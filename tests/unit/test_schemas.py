@@ -53,3 +53,14 @@ def test_currency_must_be_uppercase_three_letters() -> None:
                 "currency": {"value": "usd"},
             }
         )
+
+
+@pytest.mark.parametrize("raw", [Decimal("NaN"), Decimal("Infinity")])
+def test_decimal_fields_reject_non_finite_values(raw: Decimal) -> None:
+    with pytest.raises(ValidationError):
+        Field[Decimal](value=raw, evidence=str(raw))
+
+
+def test_non_null_fields_require_evidence() -> None:
+    with pytest.raises(ValidationError):
+        Field[str](value="INV-1")

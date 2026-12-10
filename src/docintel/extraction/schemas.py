@@ -1,7 +1,8 @@
 from datetime import date
 from decimal import Decimal
+from typing import Self
 
-from pydantic import BaseModel, ConfigDict, field_validator
+from pydantic import BaseModel, ConfigDict, field_validator, model_validator
 from pydantic import Field as PydanticField
 
 
@@ -12,6 +13,14 @@ class Field[T](BaseModel):
     confidence: float = PydanticField(default=0.0, ge=0, le=1)
     evidence: str | None = None
     page: int | None = PydanticField(default=None, ge=1)
+
+    @model_validator(mode="after")
+    def validate_value_evidence(self) -> Self:
+        if self.value is not None and not (self.evidence and self.evidence.strip()):
+            raise ValueError("Non-null extracted values require source evidence")
+        if isinstance(self.value, Decimal) and not self.value.is_finite():
+            raise ValueError("Decimal values must be finite")
+        return self
 
 
 class LineItem(BaseModel):
