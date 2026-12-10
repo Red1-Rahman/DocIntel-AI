@@ -453,24 +453,24 @@ worker = [
 
 [package.metadata.requires-dev]
 api = [
-    { name = "fastapi", specifier = ">=0.115" },
-    { name = "pydantic", specifier = ">=2.9" },
-    { name = "pydantic-settings", specifier = ">=2.6" },
-    { name = "uvicorn", extras = ["standard"], specifier = ">=0.32" },
+    { name = "fastapi", specifier = ">=0.166.0" },
+    { name = "pydantic", specifier = ">=2.14.4" },
+    { name = "pydantic-settings", specifier = ">=2.16.4" },
+    { name = "uvicorn", extras = ["standard"], specifier = ">=0.56.0" },
 ]
 dev = [
-    { name = "mypy", specifier = ">=1.13" },
-    { name = "pre-commit", specifier = ">=4.0" },
-    { name = "pydantic", specifier = ">=2.9" },
-    { name = "pytest", specifier = ">=8.3" },
-    { name = "pytest-cov", specifier = ">=6.0" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pre-commit", specifier = ">=4.7.0" },
+    { name = "pydantic", specifier = ">=2.14.4" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "ruff", specifier = ">=0.8" },
 ]
 eval = []
-ocr = [{ name = "pymupdf", specifier = ">=1.24" }]
+ocr = [{ name = "pymupdf", specifier = ">=2.2" }]
 worker = [
-    { name = "taskiq", specifier = ">=0.11" },
-    { name = "taskiq-redis", specifier = ">=1.0" },
+    { name = "taskiq", specifier = ">=0.13.0" },
+    { name = "taskiq-redis", specifier = ">=1.2.4" },
 ]
 
 [[package]]
