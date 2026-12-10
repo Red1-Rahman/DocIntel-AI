@@ -26,6 +26,7 @@ eval = []
 dev = [
     "mypy>=1.13",
     "pre-commit>=4.0",
+    "pydantic>=2.9",
     "pytest>=8.3",
     "pytest-cov>=6.0",
     "ruff>=0.8",
