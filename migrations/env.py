@@ -9,6 +9,7 @@ from sqlalchemy.ext.asyncio import async_engine_from_config
 from docintel.core.config import get_settings
 from docintel.db import models as db_models  # noqa: F401 - register model metadata
 from docintel.db.base import Base
+from docintel.db.urls import ensure_async_database_url
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
@@ -23,6 +24,7 @@ target_metadata = Base.metadata
 database_url = config.get_main_option("sqlalchemy.url")
 if database_url.startswith("driver://"):
     database_url = get_settings().database_url
+database_url = ensure_async_database_url(database_url)
 config.set_main_option("sqlalchemy.url", database_url.replace("%", "%%"))
 
 # other values from the config, defined by the needs of env.py,

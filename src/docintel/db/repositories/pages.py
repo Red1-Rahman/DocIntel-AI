@@ -15,19 +15,26 @@ class PageData(TypedDict):
     ocr_confidence: float | None
 
 
-async def upsert_pages(session: AsyncSession, document_id: UUID, pages: list[PageData]) -> None:
+async def upsert_pages(
+    session: AsyncSession, document_id: UUID, pages: list[PageData]
+) -> list[Page]:
     if not pages:
-        return
-    statement = insert(Page).values([{"document_id": document_id, **page} for page in pages])
-    statement = statement.on_conflict_do_update(
-        index_elements=[Page.document_id, Page.page_no],
-        set_={
-            "source": statement.excluded.source,
-            "text": statement.excluded.text,
-            "ocr_confidence": statement.excluded.ocr_confidence,
-        },
+        return []
+    insert_statement = insert(Page)
+    statement = (
+        insert_statement.values([{"document_id": document_id, **page} for page in pages])
+        .on_conflict_do_update(
+            index_elements=[Page.document_id, Page.page_no],
+            set_={
+                "source": insert_statement.excluded.source,
+                "text": insert_statement.excluded.text,
+                "ocr_confidence": insert_statement.excluded.ocr_confidence,
+            },
+        )
+        .returning(Page)
     )
-    await session.execute(statement)
+    result = await session.scalars(statement, execution_options={"populate_existing": True})
+    return list(result)
 
 
 async def search_pages(session: AsyncSession, query: str, *, limit: int = 20) -> list[Page]:

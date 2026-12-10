@@ -1,14 +1,18 @@
 from datetime import date
 
-from sqlalchemy import select
+from sqlalchemy import inspect, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from docintel.core.errors import DuplicateInvoiceError
-from docintel.db.models import Invoice
+from docintel.db.models import Invoice, normalize_number, normalize_supplier
 
 
 async def create_invoice(session: AsyncSession, invoice: Invoice) -> Invoice:
+    invoice.supplier_norm = normalize_supplier(invoice.supplier)
+    invoice.number_norm = normalize_number(invoice.number)
+    if inspect(invoice).pending:
+        session.expunge(invoice)
     try:
         async with session.begin_nested():
             session.add(invoice)

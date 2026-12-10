@@ -116,6 +116,7 @@ def upgrade() -> None:
             ondelete="CASCADE",
         ),
         sa.PrimaryKeyConstraint("id", name="pk_extractions"),
+        sa.UniqueConstraint("id", "document_id", name="uq_extractions_id_document"),
         sa.UniqueConstraint("document_id", "version", name="uq_extractions_document_version"),
     )
     op.create_index("ix_extractions_document_id", "extractions", ["document_id"])
@@ -148,9 +149,15 @@ def upgrade() -> None:
             name="fk_invoices_extraction_id_extractions",
             ondelete="SET NULL",
         ),
+        sa.ForeignKeyConstraint(
+            ["extraction_id", "document_id"],
+            ["extractions.id", "extractions.document_id"],
+            name="fk_invoices_extraction_document",
+        ),
         sa.PrimaryKeyConstraint("id", name="pk_invoices"),
     )
     op.create_index("ix_invoices_document_id", "invoices", ["document_id"])
+    op.create_index("ix_invoices_extraction_id", "invoices", ["extraction_id"])
     op.create_index("ix_invoices_status", "invoices", ["status"])
     op.create_index(
         "uq_invoice_supplier_number",
@@ -264,6 +271,7 @@ def downgrade() -> None:
     op.drop_table("validation_issues")
     op.drop_table("line_items")
     op.drop_index("uq_invoice_supplier_number", table_name="invoices")
+    op.drop_index("ix_invoices_extraction_id", table_name="invoices")
     op.drop_index("ix_invoices_status", table_name="invoices")
     op.drop_index("ix_invoices_document_id", table_name="invoices")
     op.drop_table("invoices")

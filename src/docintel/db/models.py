@@ -1,3 +1,4 @@
+import re
 import uuid
 from datetime import date, datetime
 from decimal import Decimal
@@ -10,6 +11,7 @@ from sqlalchemy import (
     DateTime,
     Float,
     ForeignKey,
+    ForeignKeyConstraint,
     Index,
     Integer,
     Numeric,
@@ -21,9 +23,25 @@ from sqlalchemy import (
     text,
 )
 from sqlalchemy.dialects.postgresql import JSONB, TSVECTOR
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy.orm import Mapped, mapped_column, validates
 
 from docintel.db.base import Base
+
+
+def normalize_supplier(value: str | None) -> str | None:
+    if value is None:
+        return None
+    without_suffix = re.sub(r"\s+(?:inc|ltd|llc|gmbh)\.?\s*$", "", value, flags=re.IGNORECASE)
+    normalized = re.sub(r"[^a-z0-9]", "", without_suffix.casefold())
+    return normalized or None
+
+
+def normalize_number(value: str | None) -> str | None:
+    if value is None:
+        return None
+    normalized = re.sub(r"[^a-zA-Z0-9]", "", value).upper()
+    normalized = re.sub(r"\d+", lambda match: match.group().lstrip("0") or "0", normalized)
+    return normalized or None
 
 
 class Document(Base):
@@ -87,6 +105,7 @@ class Extraction(Base):
     __tablename__ = "extractions"
     __table_args__ = (
         UniqueConstraint("document_id", "version", name="uq_extractions_document_version"),
+        UniqueConstraint("id", "document_id", name="uq_extractions_id_document"),
         CheckConstraint("version >= 1", name="version_positive"),
         CheckConstraint(
             "confidence IS NULL OR (confidence >= 0 AND confidence <= 1)",
@@ -109,6 +128,11 @@ class Extraction(Base):
 class Invoice(Base):
     __tablename__ = "invoices"
     __table_args__ = (
+        ForeignKeyConstraint(
+            ["extraction_id", "document_id"],
+            ["extractions.id", "extractions.document_id"],
+            name="fk_invoices_extraction_document",
+        ),
         Index(
             "uq_invoice_supplier_number",
             "supplier_norm",
@@ -123,7 +147,7 @@ class Invoice(Base):
         ForeignKey("documents.id", ondelete="CASCADE"), index=True
     )
     extraction_id: Mapped[uuid.UUID | None] = mapped_column(
-        ForeignKey("extractions.id", ondelete="SET NULL")
+        ForeignKey("extractions.id", ondelete="SET NULL"), index=True
     )
     number: Mapped[str | None] = mapped_column(String(128))
     invoice_date: Mapped[date | None] = mapped_column(Date)
@@ -136,6 +160,16 @@ class Invoice(Base):
     status: Mapped[str] = mapped_column(String(32), default="needs_review", index=True)
     supplier_norm: Mapped[str | None] = mapped_column(String(255))
     number_norm: Mapped[str | None] = mapped_column(String(128))
+
+    @validates("supplier")
+    def _set_supplier_norm(self, key: str, value: str | None) -> str | None:
+        self.supplier_norm = normalize_supplier(value)
+        return value
+
+    @validates("number")
+    def _set_number_norm(self, key: str, value: str | None) -> str | None:
+        self.number_norm = normalize_number(value)
+        return value
 
 
 class LineItem(Base):
