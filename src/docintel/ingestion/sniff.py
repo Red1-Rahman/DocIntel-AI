@@ -4,6 +4,7 @@ Filenames and `Content-Type` headers are never trusted: the bytes decide the typ
 and the extension must agree with them.
 """
 
+from codecs import getincrementaldecoder
 from collections.abc import Sequence
 from enum import StrEnum
 from pathlib import Path
@@ -101,7 +102,7 @@ def detect_type(sample: bytes, filename: str) -> DocType:
 
 def assert_xlsx_members(names: Sequence[str]) -> None:
     """Require the zip entries that make an archive a real xlsx workbook."""
-    if "[Content_Types].xml" not in names or not any(n.startswith("xl/") for n in names):
+    if "[Content_Types].xml" not in names or "xl/workbook.xml" not in names:
         raise UnsupportedFileType("zip archive is not a valid xlsx workbook")
 
 
@@ -109,9 +110,10 @@ def _looks_like_text(sample: bytes) -> bool:
     """CSV has no magic bytes: it must be NUL-free and decode as UTF-8 text."""
     if b"\x00" in sample:
         return False
+    decoder = getincrementaldecoder("utf-8")()
     try:
-        sample.decode("utf-8")
-    except UnicodeDecodeError as e:
-        # A multi-byte character cut off at the sample boundary is not a failure.
-        return e.start >= len(sample) - 4
-    return True
+        decoder.decode(sample, final=False)
+    except UnicodeDecodeError:
+        return False
+    buffered_bytes, _ = decoder.getstate()
+    return not buffered_bytes or len(sample) == SAMPLE_BYTES

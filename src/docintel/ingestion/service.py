@@ -42,8 +42,7 @@ async def accept_file(
     exists; any failure removes the stored file.
     """
     cfg = settings or get_settings()
-    stored = await asyncio.to_thread(
-        save_stream,
+    stored = await _save_stream(
         stream,
         dest_dir=Path(cfg.storage_dir),
         max_bytes=cfg.max_upload_mb * 1024 * 1024,
@@ -56,6 +55,31 @@ async def accept_file(
     except BaseException:
         await asyncio.to_thread(path.unlink, missing_ok=True)
         raise
+
+
+async def _save_stream(stream: BinaryIO, *, dest_dir: Path, max_bytes: int) -> StoredFile:
+    worker = asyncio.create_task(
+        asyncio.to_thread(save_stream, stream, dest_dir=dest_dir, max_bytes=max_bytes)
+    )
+    try:
+        return await asyncio.shield(worker)
+    except asyncio.CancelledError as cancellation:
+        try:
+            stored = await _wait_for_task(worker)
+            cleanup = asyncio.create_task(asyncio.to_thread(stored.path.unlink, missing_ok=True))
+            await _wait_for_task(cleanup)
+        except (Exception, asyncio.CancelledError) as error:
+            raise cancellation from error
+        raise cancellation
+
+
+async def _wait_for_task[T](task: asyncio.Task[T]) -> T:
+    while not task.done():
+        try:
+            await asyncio.shield(task)
+        except asyncio.CancelledError:
+            continue
+    return task.result()
 
 
 async def _record(
@@ -78,6 +102,7 @@ async def _record(
             mime=sniff.MIME_TYPES[doc_type],
             sha256=stored.sha256,
             size=stored.size,
+            storage_key=path.name,
             batch_id=batch_id,
         )
         await session.commit()

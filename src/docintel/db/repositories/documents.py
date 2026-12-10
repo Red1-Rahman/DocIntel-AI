@@ -13,10 +13,12 @@ async def create_document(
     mime: str,
     sha256: str,
     size: int,
+    storage_key: str | None = None,
     batch_id: UUID | None = None,
 ) -> Document:
     document = Document(
         filename=filename,
+        storage_key=storage_key,
         mime=mime,
         sha256=sha256,
         size=size,

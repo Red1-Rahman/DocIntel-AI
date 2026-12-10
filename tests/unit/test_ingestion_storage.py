@@ -45,3 +45,15 @@ def test_finalize_renames_part_to_extension(tmp_path: Path) -> None:
     assert target.suffix == ".pdf"
     assert target.exists()
     assert not stored.path.exists()
+
+
+def test_resolve_storage_path_uses_stored_key(tmp_path: Path) -> None:
+    assert storage.resolve_storage_path("document.pdf", storage_dir=tmp_path) == (
+        tmp_path / "document.pdf"
+    )
+
+
+@pytest.mark.parametrize("storage_key", ["", "../outside.pdf", "..\\outside.pdf"])
+def test_resolve_storage_path_rejects_path_traversal(tmp_path: Path, storage_key: str) -> None:
+    with pytest.raises(ValueError, match="storage key must be a file name"):
+        storage.resolve_storage_path(storage_key, storage_dir=tmp_path)

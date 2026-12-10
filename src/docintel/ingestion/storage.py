@@ -46,3 +46,15 @@ def finalize(stored: StoredFile, extension: str) -> Path:
     target = stored.path.with_suffix(extension)
     stored.path.rename(target)
     return target
+
+
+def resolve_storage_path(storage_key: str, *, storage_dir: Path) -> Path:
+    """Resolve a database storage key without allowing it to escape the storage directory."""
+    if (
+        not storage_key
+        or Path(storage_key).name != storage_key
+        or "/" in storage_key
+        or "\\" in storage_key
+    ):
+        raise ValueError("storage key must be a file name")
+    return storage_dir / storage_key

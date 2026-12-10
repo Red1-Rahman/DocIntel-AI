@@ -30,7 +30,7 @@ def guard_image(path: Path, *, max_pixels: int) -> None:
     """Reject images whose declared width x height exceeds the pixel limit."""
     dimensions = image_dimensions(path)
     if dimensions is None:
-        return
+        raise CorruptFile("could not read image dimensions")
     width, height = dimensions
     if width <= 0 or height <= 0 or width * height > max_pixels:
         raise CorruptFile("image dimensions exceed the pixel limit")
@@ -109,8 +109,8 @@ def _tiff_dimensions(fh: BinaryIO, header: bytes) -> tuple[int, int] | None:
             continue
         if int.from_bytes(entry[4:8], "little" if little_endian else "big") != 1:
             return None  # count != 1 means the value field is an offset, not a size
-        if value_type == 3:  # SHORT: right-aligned in the value field
-            value = u16(raw[:2] if little_endian else raw[2:])
+        if value_type == 3:  # SHORT: left-justified in the value field
+            value = u16(raw[:2])
         elif value_type == 4:  # LONG
             value = int.from_bytes(raw, "little" if little_endian else "big")
         else:

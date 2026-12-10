@@ -28,6 +28,15 @@ def _tiff(width: int = 8, height: int = 8) -> bytes:
     return header + struct.pack("<H", 2) + entries + struct.pack("<I", 0)
 
 
+def _big_endian_tiff(width: int = 8, height: int = 8) -> bytes:
+    entries = b"".join(
+        struct.pack(">HHI", tag, 3, 1) + struct.pack(">H", value) + b"\x00\x00"
+        for tag, value in ((256, width), (257, height))
+    )
+    header = b"MM\x00*" + struct.pack(">I", 8)
+    return header + struct.pack(">H", 2) + entries + struct.pack(">I", 0)
+
+
 def _xlsx(*, with_workbook: bool = True) -> bytes:
     buffer = io.BytesIO()
     with zipfile.ZipFile(buffer, "w", zipfile.ZIP_DEFLATED) as archive:
@@ -86,9 +95,27 @@ def test_detect_type_rejects_csv_with_bad_encoding() -> None:
         sniff.detect_type(b"caf\xe9,10\n", "list.csv")
 
 
+def test_detect_type_rejects_invalid_trailing_utf8_byte() -> None:
+    with pytest.raises(UnsupportedFileType):
+        sniff.detect_type(b"name,value\ninvoice,12\xff", "list.csv")
+
+
+def test_detect_type_accepts_incomplete_utf8_at_sample_boundary() -> None:
+    prefix = b"name,value\ninvoice,12"
+    sample = prefix + b"x" * (sniff.SAMPLE_BYTES - len(prefix) - 2) + b"\xe2\x82"
+    assert sniff.detect_type(sample, "list.csv") is DocType.CSV
+
+
+def test_detect_type_rejects_incomplete_utf8_at_end_of_file() -> None:
+    with pytest.raises(UnsupportedFileType):
+        sniff.detect_type(b"name,value\ninvoice,12\xe2\x82", "list.csv")
+
+
 def test_assert_xlsx_members_requires_workbook_entries() -> None:
     with pytest.raises(UnsupportedFileType):
         sniff.assert_xlsx_members(["mimetype", "META-INF/MANIFEST.MF"])
+    with pytest.raises(UnsupportedFileType):
+        sniff.assert_xlsx_members(["[Content_Types].xml", "xl/worksheets/sheet1.xml"])
     sniff.assert_xlsx_members(["[Content_Types].xml", "xl/workbook.xml"])
 
 
@@ -132,6 +159,14 @@ def test_image_dimensions_reads_png_jpeg_tiff(tmp_path: Path) -> None:
         assert guards.image_dimensions(path) == expected
 
 
+def test_guard_image_allows_small_big_endian_tiff(tmp_path: Path) -> None:
+    path = tmp_path / "big-endian.tiff"
+    path.write_bytes(_big_endian_tiff())
+
+    assert guards.image_dimensions(path) == (8, 8)
+    guards.guard_image(path, max_pixels=1_000_000)
+
+
 def test_guard_image_rejects_pixel_bomb(tmp_path: Path) -> None:
     path = tmp_path / "bomb.png"
     path.write_bytes(_png(width=100_000, height=100_000))
@@ -145,7 +180,8 @@ def test_guard_image_allows_small_image(tmp_path: Path) -> None:
     guards.guard_image(path, max_pixels=1_000_000)
 
 
-def test_guard_image_ignores_unknown_format(tmp_path: Path) -> None:
-    path = tmp_path / "plain.txt"
-    path.write_bytes(b"no image header here")
-    guards.guard_image(path, max_pixels=1)
+def test_guard_image_rejects_uninspectable_image(tmp_path: Path) -> None:
+    path = tmp_path / "broken.png"
+    path.write_bytes(b"\x89PNG\r\n\x1a\n")
+    with pytest.raises(CorruptFile, match="could not read image dimensions"):
+        guards.guard_image(path, max_pixels=1)
