@@ -10,9 +10,12 @@ dependencies = []
 
 [dependency-groups]
 api = [
+    "alembic>=1.13",
+    "asyncpg>=0.30",
     "fastapi>=0.166.0",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
+    "sqlalchemy[asyncio]>=2.0",
     "uvicorn[standard]>=0.56.0",
 ]
 worker = [
@@ -30,6 +33,7 @@ dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.8",
+    "testcontainers[postgres]>=4.9",
 ]
 
 [build-system]

@@ -12,3 +12,4 @@ Errors returned by API endpoints use `ErrorResponse` with a stable `code` and a 
 | `file_too_large` | 413 | Upload exceeds the configured byte limit |
 | `page_limit_exceeded` | 413 | Document exceeds the configured page limit |
 | `not_found` | 404 | Requested resource does not exist |
+| `duplicate_invoice` | 409 | An invoice with the same normalized supplier and number already exists |

@@ -10,6 +10,7 @@ class ErrorCode(StrEnum):
     FILE_TOO_LARGE = "file_too_large"
     PAGE_LIMIT_EXCEEDED = "page_limit_exceeded"
     NOT_FOUND = "not_found"
+    DUPLICATE_INVOICE = "duplicate_invoice"
 
 
 class DocIntelError(Exception):
@@ -54,3 +55,8 @@ class PageLimitExceeded(DocIntelError):
 class ResourceNotFound(DocIntelError):
     code = ErrorCode.NOT_FOUND
     http_status = 404
+
+
+class DuplicateInvoiceError(DocIntelError):
+    code = ErrorCode.DUPLICATE_INVOICE
+    http_status = 409
