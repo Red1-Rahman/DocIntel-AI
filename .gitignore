@@ -221,3 +221,44 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- env / secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- node / next ---
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- runtime data ---
+storage/
+data/
+pgdata/
+chroma_data/
+valkey_data/
+*.log
+
+# --- eval data (commit gold JSON + generator config, not bulky files) ---
+eval/datasets/raw/
+eval/datasets/generated/
+!eval/datasets/gold/
+
+# --- models / weights ---
+*.gguf
+*.safetensors
+*.pt
+*.onnx
+
+# --- notebooks / editors / OS ---
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
