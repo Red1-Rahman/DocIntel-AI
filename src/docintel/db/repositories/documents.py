@@ -1,5 +1,6 @@
 from uuid import UUID
 
+from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from docintel.db.models import Document
@@ -24,3 +25,8 @@ async def create_document(
     session.add(document)
     await session.flush()
     return document
+
+
+async def get_document_by_sha256(session: AsyncSession, sha256: str) -> Document | None:
+    result = await session.execute(select(Document).where(Document.sha256 == sha256))
+    return result.scalar_one_or_none()
