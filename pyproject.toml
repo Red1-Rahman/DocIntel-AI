@@ -10,25 +10,25 @@ dependencies = []
 
 [dependency-groups]
 api = [
-    "fastapi>=0.115",
-    "pydantic>=2.9",
-    "pydantic-settings>=2.6",
-    "uvicorn[standard]>=0.32",
+    "fastapi>=0.166.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "uvicorn[standard]>=0.56.0",
 ]
 worker = [
-    "taskiq>=0.11",
-    "taskiq-redis>=1.0",
+    "taskiq>=0.13.0",
+    "taskiq-redis>=1.2.4",
 ]
 ocr = [
-    "pymupdf>=1.24",
+    "pymupdf>=2.2",
 ]
 eval = []
 dev = [
-    "mypy>=1.13",
-    "pre-commit>=4.0",
-    "pydantic>=2.9",
-    "pytest>=8.3",
-    "pytest-cov>=6.0",
+    "mypy>=2.4.1",
+    "pre-commit>=4.7.0",
+    "pydantic>=2.14.4",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
     "ruff>=0.8",
 ]
 
