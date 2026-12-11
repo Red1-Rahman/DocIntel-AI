@@ -9,6 +9,7 @@ class ErrorCode(StrEnum):
     PASSWORD_PROTECTED = "password_protected"  # noqa: S105 - stable public error code
     FILE_TOO_LARGE = "file_too_large"
     PAGE_LIMIT_EXCEEDED = "page_limit_exceeded"
+    EMPTY_DOCUMENT = "empty_document"
     NOT_FOUND = "not_found"
     DUPLICATE_INVOICE = "duplicate_invoice"
 
@@ -50,6 +51,11 @@ class FileTooLarge(DocIntelError):
 class PageLimitExceeded(DocIntelError):
     code = ErrorCode.PAGE_LIMIT_EXCEEDED
     http_status = 413
+
+
+class EmptyDocument(DocIntelError):
+    code = ErrorCode.EMPTY_DOCUMENT
+    http_status = 422
 
 
 class ResourceNotFound(DocIntelError):
