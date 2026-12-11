@@ -34,6 +34,7 @@ ocr = [
 eval = []
 dev = [
     "mypy>=2.4.1",
+    "pandas-stubs>=3.1.2.261202",
     "pre-commit>=4.7.0",
     "pydantic>=2.14.4",
     "pymupdf-stubs==2.2.post2",
@@ -41,6 +42,8 @@ dev = [
     "pytest-cov>=7.1.0",
     "ruff>=0.8",
     "testcontainers[postgres]>=4.9",
+    "types-openpyxl>=3.1.5.20261204",
+    "types-xlrd>=2.0.0.20261206",
 ]
 
 [build-system]

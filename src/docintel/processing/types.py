@@ -58,3 +58,11 @@ class SheetTable:
     columns: tuple[str, ...]
     rows: tuple[tuple[str, ...], ...]
     row_count: int
+
+
+@dataclass(frozen=True, slots=True)
+class TabularDocument:
+    """All readable sheets of a workbook plus the sheets that held no content."""
+
+    tables: tuple[SheetTable, ...]
+    empty_sheets: tuple[str, ...]

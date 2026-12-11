@@ -12,6 +12,7 @@ import sys
 import zlib
 from pathlib import Path
 
+import openpyxl
 import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
@@ -142,6 +143,41 @@ def make_huge_dimension_png(path: Path) -> None:
     path.write_bytes(signature + chunk)
 
 
+def make_multi_sheet_xlsx(path: Path) -> None:
+    """Three sheets: merged title + header + data, an empty sheet, a plain table."""
+    workbook = openpyxl.Workbook()
+    invoice = workbook.active
+    invoice.title = "Invoice"
+    invoice.merge_cells("A1:C1")
+    invoice["A1"] = "Quarterly Invoice Report"
+    invoice.append(["Item", "Qty", "Price"])
+    invoice.append(["Widget", 2, 19.99])
+    invoice.append(["Gadget", 1, 125.0])
+    workbook.create_sheet("Empty")
+    items = workbook.create_sheet("Items")
+    items.append(["SKU", "Amount"])
+    items.append(["A-1", 42.5])
+    merged = workbook.create_sheet("Merged")
+    merged.merge_cells("A1:C1")
+    merged["A1"] = "Quarterly Report"
+    merged.merge_cells("A2:C2")
+    merged["A2"] = "Details"
+    merged.append(["Widget", 2, 19.99])
+    workbook.save(path)
+
+
+def make_latin1_csv(path: Path) -> None:
+    """ISO-8859-1 CSV with ';' delimiter and accented French text."""
+    content = "Client;Ville;Montant\nÉléphant SAS;été à Paris;1234,56\nCafé Étoile;Zürich;99,00\n"
+    path.write_bytes(content.encode("iso-8859-1"))
+
+
+def make_corrupt_xlsx(path: Path) -> None:
+    """First half of the multi-sheet workbook: a broken zip."""
+    data = (FIXTURES_DIR / "multi_sheet.xlsx").read_bytes()
+    path.write_bytes(data[: len(data) // 2])
+
+
 def main() -> None:
     force = "--force" in sys.argv[1:]
     FIXTURES_DIR.mkdir(parents=True, exist_ok=True)
@@ -158,6 +194,9 @@ def main() -> None:
         (FIXTURES_DIR / "one_pixel.png", make_one_pixel_png),
         (FIXTURES_DIR / "truncated.png", make_truncated_png),
         (FIXTURES_DIR / "huge_dimension.png", make_huge_dimension_png),
+        (FIXTURES_DIR / "multi_sheet.xlsx", make_multi_sheet_xlsx),
+        (FIXTURES_DIR / "latin1.csv", make_latin1_csv),
+        (FIXTURES_DIR / "corrupt.xlsx", make_corrupt_xlsx),
     ]
     for path, builder in fixtures:
         if force or not path.exists():
