@@ -1,5 +1,7 @@
 """Unit tests for the OCR engine contract, word grouping, Tesseract mapping and cache."""
 
+import subprocess
+import sys
 from pathlib import Path
 
 import pytesseract
@@ -123,7 +125,7 @@ def test_tesseract_engine_maps_failures_to_typed_error(
         raise RuntimeError("Tesseract process timeout")
 
     monkeypatch.setattr(pytesseract, "image_to_data", boom)
-    with pytest.raises(DocIntelError, match="tesseract failed") as excinfo:
+    with pytest.raises(DocIntelError, match="tesseract exceeded") as excinfo:
         TesseractOcrEngine().recognize(Image.new("L", (10, 10)))
     assert excinfo.value.code is ErrorCode.INTERNAL_ERROR
 
@@ -153,6 +155,35 @@ def test_cached_engine_misses_for_different_pixels(tmp_path: Path) -> None:
     engine.recognize(Image.new("L", (4, 4), 200))
     engine.recognize(Image.new("L", (5, 4), 10))
     assert inner.calls == 3
+
+
+def test_cached_engine_digest_includes_palette_transparency(tmp_path: Path) -> None:
+    inner = CountingEngine()
+    engine = CachedOcrEngine(inner, tmp_path)
+    transparent = Image.new("P", (1, 1), 0)
+    opaque = Image.new("P", (1, 1), 0)
+    palette = [0] * 768
+    palette[:3] = [255, 0, 0]
+    transparent.putpalette(palette)
+    opaque.putpalette(palette)
+    transparent.info["transparency"] = 0
+
+    engine.recognize(transparent)
+    engine.recognize(opaque)
+
+    assert inner.calls == 2
+
+
+def test_importing_ocr_helpers_does_not_import_pytesseract() -> None:
+    code = (
+        "import sys; from docintel.processing.ocr import lines_from_words; "
+        "assert 'pytesseract' not in sys.modules"
+    )
+    subprocess.run(  # noqa: S603 - fixed code; no untrusted shell input
+        [sys.executable, "-c", code],
+        check=True,
+        cwd=Path(__file__).resolve().parents[2],
+    )
 
 
 def test_cached_engine_survives_corrupt_cache_entry(tmp_path: Path) -> None:

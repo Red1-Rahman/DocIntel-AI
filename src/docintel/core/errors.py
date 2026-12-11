@@ -38,6 +38,10 @@ class CorruptFile(DocIntelError):
     http_status = 422
 
 
+class PageTooLarge(CorruptFile):
+    pass
+
+
 class PasswordProtected(DocIntelError):
     code = ErrorCode.PASSWORD_PROTECTED
     http_status = 422
@@ -56,6 +60,14 @@ class PageLimitExceeded(DocIntelError):
 class EmptyDocument(DocIntelError):
     code = ErrorCode.EMPTY_DOCUMENT
     http_status = 422
+
+
+class OcrError(DocIntelError):
+    pass
+
+
+class OcrTimeout(OcrError):
+    pass
 
 
 class ResourceNotFound(DocIntelError):

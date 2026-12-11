@@ -18,7 +18,6 @@ from collections.abc import Callable, Sequence
 from pathlib import Path
 from typing import Any, Final, Protocol, runtime_checkable
 
-import pytesseract
 from PIL import Image
 
 from docintel.core.errors import OcrError, OcrTimeout, ValidationError
@@ -122,6 +121,8 @@ class TesseractOcrEngine:
         self.cache_key: str = f"tesseract|lang={lang or 'default'}"
 
     def recognize(self, image: Image.Image) -> OcrResult:
+        import pytesseract
+
         options: dict[str, Any] = {}
         if self._lang is not None:  # keep the default call identical to the original
             options["lang"] = self._lang
@@ -249,7 +250,9 @@ class CachedOcrEngine:
 def _image_digest(image: Image.Image) -> str:
     header = f"{image.mode}:{image.width}x{image.height}:".encode()
     palette = bytes(image.getpalette() or ()) if image.mode == "P" else b""
-    return hashlib.sha256(header + image.tobytes() + palette).hexdigest()
+    with image.convert("RGBA") as rgba:
+        visible_pixels = rgba.tobytes()
+    return hashlib.sha256(header + image.tobytes() + palette + visible_pixels).hexdigest()
 
 
 def _cache_key(image: Image.Image, namespace: str) -> str:
