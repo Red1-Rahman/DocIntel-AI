@@ -144,7 +144,7 @@ def make_huge_dimension_png(path: Path) -> None:
 
 
 def make_multi_sheet_xlsx(path: Path) -> None:
-    """Three sheets: merged title + header + data, an empty sheet, a plain table."""
+    """Four sheets: merged title, empty sheet, plain table, fully merged header."""
     workbook = openpyxl.Workbook()
     invoice = workbook.active
     invoice.title = "Invoice"
