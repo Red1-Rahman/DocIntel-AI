@@ -61,6 +61,7 @@ class Word:
     bbox: BBox
 
     def __post_init__(self) -> None:
+        object.__setattr__(self, "bbox", _freeze(self.bbox))
         _check_confidence(self.confidence, "Word.confidence")
         _check_bbox(self.bbox, "Word.bbox")
 
@@ -85,6 +86,7 @@ class TextBlock:
     confidence: float
 
     def __post_init__(self) -> None:
+        object.__setattr__(self, "bbox", _freeze(self.bbox))
         _check_confidence(self.confidence, "TextBlock.confidence")
         _check_bbox(self.bbox, "TextBlock.bbox")
 
