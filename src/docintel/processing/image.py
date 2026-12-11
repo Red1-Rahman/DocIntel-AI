@@ -89,7 +89,7 @@ def preprocess_for_ocr(image: Image.Image) -> Image.Image:
     Deskew is deferred to the T06 OCR benchmark; this path is opt-in and its
     quality is measured there before it is ever enabled by default.
     """
-    prepared = image.convert("L")
+    prepared = _grayscale_for_ocr(image)
     short_side = min(prepared.size)
     if 0 < short_side < MIN_OCR_SIDE:
         scale = min(MAX_UPSCALE, MIN_OCR_SIDE / short_side)
@@ -102,6 +102,29 @@ def preprocess_for_ocr(image: Image.Image) -> Image.Image:
     if _is_low_contrast(prepared):
         prepared = prepared.point(_otsu_lut(_otsu_threshold(prepared.histogram())))
     return prepared
+
+
+def _grayscale_for_ocr(image: Image.Image) -> Image.Image:
+    if "A" in image.getbands() or "transparency" in image.info:
+        with image.convert("RGBA") as rgba, Image.new("RGBA", image.size, "white") as background:
+            composited = Image.alpha_composite(background, rgba)
+            try:
+                return composited.convert("L")
+            finally:
+                composited.close()
+
+    if image.mode == "I" or image.mode == "F" or image.mode.startswith("I;16"):
+        extrema = image.getextrema()
+        if isinstance(extrema[0], tuple):
+            return image.convert("L")
+        low, high = extrema
+        if high > low and math.isfinite(low) and math.isfinite(high):
+            normalized = image.point(lambda value: (value - low) * 255 / (high - low) + 0.5)
+            try:
+                return normalized.convert("L")
+            finally:
+                normalized.close()
+    return image.convert("L")
 
 
 def _is_low_contrast(image: Image.Image) -> bool:

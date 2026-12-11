@@ -1,5 +1,6 @@
 """Unit tests for the image reader: PNG, EXIF rotation, TIFF frames, bombs."""
 
+import struct
 from pathlib import Path
 
 import pytest
@@ -9,7 +10,7 @@ from docintel.core.config import Settings
 from docintel.core.errors import CorruptFile, PageLimitExceeded
 from docintel.processing import image as image_module
 from docintel.processing.image import iter_image_pages, preprocess_for_ocr
-from docintel.processing.types import PageSource
+from docintel.processing.types import OcrResult, PageSource
 
 from .fake_ocr import FakeOcrEngine
 
@@ -98,3 +99,52 @@ def test_preprocess_binarizes_low_contrast_input() -> None:
     colors = processed.getcolors(maxcolors=256)
     assert colors is not None
     assert {value for _count, value in colors} <= {0, 255}
+
+
+def test_preprocess_composites_transparency_before_ocr(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    class CapturingEngine:
+        def __init__(self) -> None:
+            self.images: list[Image.Image] = []
+
+        def recognize(self, image: Image.Image) -> OcrResult:
+            self.images.append(image.copy())
+            return OcrResult(text="", words=())
+
+    monkeypatch.setattr(image_module, "MIN_OCR_SIDE", 1)
+    path = tmp_path / "transparent.png"
+    Image.new("RGBA", (60, 60), (0, 0, 0, 0)).save(path)
+    engine = CapturingEngine()
+
+    list(iter_image_pages(path, ocr_engine=engine, preprocess=True))
+
+    assert len(engine.images) == 1
+    assert engine.images[0].mode == "L"
+    assert engine.images[0].getextrema() == (255, 255)
+
+
+def test_preprocess_normalizes_high_bit_grayscale(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr(image_module, "MIN_OCR_SIDE", 1)
+    left = struct.pack("<10H", *([10_000] * 10))
+    right = struct.pack("<10H", *([20_000] * 10))
+    image = Image.frombytes("I;16", (20, 20), (left + right) * 20)
+
+    processed = preprocess_for_ocr(image)
+
+    assert processed.mode == "L"
+    assert processed.getextrema() == (0, 255)
+
+
+def test_preprocess_keeps_opaque_eight_bit_grayscale_conversion(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr(image_module, "MIN_OCR_SIDE", 1)
+    monkeypatch.setattr(image_module, "_is_low_contrast", lambda _image: False)
+    image = Image.new("RGB", (10, 10), (40, 100, 180))
+
+    processed = preprocess_for_ocr(image)
+
+    assert processed.getpixel((5, 5)) == image.convert("L").getpixel((5, 5))
