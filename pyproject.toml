@@ -23,7 +23,13 @@ worker = [
     "taskiq-redis>=1.2.4",
 ]
 ocr = [
+    "charset-normalizer>=3.4",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "pillow>=11.0",
+    "pytesseract>=0.3.13",
     "pymupdf>=2.2",
+    "xlrd>=2.0.1",
 ]
 eval = []
 dev = [
