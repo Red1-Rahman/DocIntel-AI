@@ -1,11 +1,14 @@
 """Regenerate the tiny fixture files under ``tests/fixtures/``.
 
 Run from the repo root: ``uv run python tests/fixtures/generate_fixtures.py``
-Every committed fixture stays well under 200 KB.
+Only missing fixtures are written by default (the tree stays clean); pass
+``--force`` to rebuild every fixture. Every committed fixture stays under 200 KB.
+Note: ``encrypted.pdf`` is not byte-stable across rebuilds (AES uses a random IV).
 """
 
 import io
 import struct
+import sys
 import zlib
 from pathlib import Path
 
@@ -24,7 +27,7 @@ def make_digital_pdf(path: Path) -> None:
         page = doc.new_page()
         page.insert_text((72, 72), f"INVOICE digital sample page {page_no}.")
         page.insert_text((72, 100), "Supplier: ACME Corp; Total: 1234.56; ")
-    doc.save(path)
+    doc.save(path, deflate=True, no_new_id=True)
     doc.close()
 
 
@@ -40,7 +43,7 @@ def make_scanned_pdf(path: Path) -> None:
     doc = pymupdf.open()
     page = doc.new_page(width=800, height=600)
     page.insert_image(pymupdf.Rect(0, 0, 800, 600), stream=buffer.getvalue())
-    doc.save(path, deflate=True)
+    doc.save(path, deflate=True, no_new_id=True)
     doc.close()
 
 
@@ -76,6 +79,7 @@ def make_encrypted_pdf(path: Path) -> None:
         encryption=pymupdf.PDF_ENCRYPT_AES_256,
         user_pw=ENCRYPTED_PASSWORD,
         owner_pw=ENCRYPTED_PASSWORD,
+        no_new_id=True,
     )
     doc.close()
 
@@ -139,19 +143,25 @@ def make_huge_dimension_png(path: Path) -> None:
 
 
 def main() -> None:
+    force = "--force" in sys.argv[1:]
     FIXTURES_DIR.mkdir(parents=True, exist_ok=True)
-    make_digital_pdf(FIXTURES_DIR / "digital.pdf")
-    make_scanned_pdf(FIXTURES_DIR / "scanned.pdf")
-    make_empty_pdf(FIXTURES_DIR / "empty.pdf")
-    make_encrypted_pdf(FIXTURES_DIR / "encrypted.pdf")
-    make_truncated_pdf(FIXTURES_DIR / "truncated.pdf")
-    make_zero_byte_pdf(FIXTURES_DIR / "zero_byte.pdf")
-    make_fake_executable_pdf(FIXTURES_DIR / "fake_executable.pdf")
-    make_rotated_png(FIXTURES_DIR / "rotated.png")
-    make_three_frame_tiff(FIXTURES_DIR / "three_frame.tiff")
-    make_one_pixel_png(FIXTURES_DIR / "one_pixel.png")
-    make_truncated_png(FIXTURES_DIR / "truncated.png")
-    make_huge_dimension_png(FIXTURES_DIR / "huge_dimension.png")
+    fixtures = [
+        (FIXTURES_DIR / "digital.pdf", make_digital_pdf),
+        (FIXTURES_DIR / "scanned.pdf", make_scanned_pdf),
+        (FIXTURES_DIR / "empty.pdf", make_empty_pdf),
+        (FIXTURES_DIR / "encrypted.pdf", make_encrypted_pdf),
+        (FIXTURES_DIR / "truncated.pdf", make_truncated_pdf),
+        (FIXTURES_DIR / "zero_byte.pdf", make_zero_byte_pdf),
+        (FIXTURES_DIR / "fake_executable.pdf", make_fake_executable_pdf),
+        (FIXTURES_DIR / "rotated.png", make_rotated_png),
+        (FIXTURES_DIR / "three_frame.tiff", make_three_frame_tiff),
+        (FIXTURES_DIR / "one_pixel.png", make_one_pixel_png),
+        (FIXTURES_DIR / "truncated.png", make_truncated_png),
+        (FIXTURES_DIR / "huge_dimension.png", make_huge_dimension_png),
+    ]
+    for path, builder in fixtures:
+        if force or not path.exists():
+            builder(path)
     for fixture in sorted(FIXTURES_DIR.glob("*.*")):
         if fixture.suffix == ".py":
             continue
