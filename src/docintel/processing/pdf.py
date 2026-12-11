@@ -14,7 +14,7 @@ import math
 import unicodedata
 from collections.abc import Generator
 from pathlib import Path
-from typing import Final
+from typing import Final, Protocol, cast
 
 import pymupdf
 
@@ -52,7 +52,16 @@ DEFAULT_MAX_RENDER_PIXELS: Final = 100_000_000
 GARBLED_RATIO: Final = 0.3
 _BROKEN_CATEGORIES: Final = frozenset({"Cc", "Cn", "Co", "Cs"})
 #: MuPDF reports bad files as RuntimeError (open) or FzErrorBase subclasses (page access).
-_LIBRARY_ERRORS: Final = (RuntimeError, ValueError, OSError, pymupdf.mupdf.FzErrorBase)
+_MUPDF_ERROR_BASE: Final[type[Exception]] = cast(
+    type[Exception],
+    getattr(getattr(pymupdf, "mupdf"), "FzErrorBase"),  # noqa: B009
+)
+_LIBRARY_ERRORS: Final = (RuntimeError, ValueError, OSError, _MUPDF_ERROR_BASE)
+
+
+class _DocumentStatus(Protocol):
+    is_pdf: bool
+    is_repaired: bool
 
 
 def iter_pdf_pages(
@@ -105,7 +114,9 @@ def _iter_pages(
     except _LIBRARY_ERRORS as exc:  # FileDataError/EmptyFileError are RuntimeError
         raise CorruptFile(f"cannot read pdf: {exc}") from exc
     try:
-        if not doc.is_pdf:  # MuPDF also opens images/EPUB/XPS; only real PDFs are accepted
+        # PyMuPDF 2.2 exposes these runtime attributes but omits them from its stubs.
+        status = cast(_DocumentStatus, doc)
+        if not status.is_pdf:  # MuPDF also opens images/EPUB/XPS; only real PDFs are accepted
             raise CorruptFile("file is not a PDF document")
         if doc.needs_pass:
             raise PasswordProtected("pdf requires a password")
@@ -113,7 +124,7 @@ def _iter_pages(
             raise EmptyDocument("pdf has no pages")
         if max_pages is not None and doc.page_count > max_pages:
             raise PageLimitExceeded(f"pdf has {doc.page_count} pages, limit is {max_pages}")
-        if doc.is_repaired:
+        if status.is_repaired:
             logger.warning("pdf was structurally repaired", extra={"pages": doc.page_count})
         for index in range(doc.page_count):
             yield _read_page(
@@ -180,14 +191,19 @@ def _fit_dpi(page: pymupdf.Page, dpi: int, max_pixels: int, page_no: int) -> int
 
     if pixels(dpi) <= max_pixels:
         return dpi
-    fitted = int(dpi * math.sqrt(max_pixels / pixels(dpi)))
-    while fitted >= MIN_OCR_DPI and pixels(fitted) > max_pixels:  # ceil() rounding guard
-        fitted -= 1
-    if fitted < MIN_OCR_DPI:
+    if pixels(MIN_OCR_DPI) > max_pixels:
         raise PageTooLarge(
             f"pdf page {page_no} ({width_pt:.0f}x{height_pt:.0f} pt) cannot be rendered "
             f"within {max_pixels} pixels"
         )
+    low, high = MIN_OCR_DPI, dpi
+    while low < high:
+        middle = (low + high + 1) // 2
+        if pixels(middle) <= max_pixels:
+            low = middle
+        else:
+            high = middle - 1
+    fitted = low
     logger.info("scanned page rendered at reduced dpi", extra={"page": page_no, "dpi": fitted})
     return fitted
 

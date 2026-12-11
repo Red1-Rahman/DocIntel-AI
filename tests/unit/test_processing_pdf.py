@@ -14,7 +14,7 @@ from docintel.core.errors import (
     PageLimitExceeded,
     PasswordProtected,
 )
-from docintel.processing.pdf import iter_pdf_pages
+from docintel.processing.pdf import _fit_dpi, iter_pdf_pages
 from docintel.processing.types import PageSource
 
 from .fake_ocr import FakeOcrEngine
@@ -80,6 +80,15 @@ def test_iteration_can_stop_early() -> None:
     first = next(iterator)
     assert first.page_no == 1
     iterator.close()  # closes the document without reading the remaining pages
+
+
+def test_fit_dpi_keeps_minimum_dpi_when_integer_estimate_rounds_down() -> None:
+    document = pymupdf.open()
+    try:
+        page = document.new_page(width=100, height=100)
+        assert _fit_dpi(page, dpi=300, max_pixels=10_000, page_no=1) == 72
+    finally:
+        document.close()
 
 
 def _build_long_pdf(path: Path, pages: int) -> None:
