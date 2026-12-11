@@ -663,6 +663,7 @@ dev = [
     { name = "mypy" },
     { name = "pre-commit" },
     { name = "pydantic" },
+    { name = "pymupdf-stubs" },
     { name = "pytest" },
     { name = "pytest-cov" },
     { name = "ruff" },
@@ -698,6 +699,7 @@ dev = [
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "pre-commit", specifier = ">=4.7.0" },
     { name = "pydantic", specifier = ">=2.14.4" },
+    { name = "pymupdf-stubs", specifier = "==2.2.post2" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "ruff", specifier = ">=0.8" },
@@ -2164,6 +2166,18 @@ dependencies = [
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/26/ca/9c420be0671e228fd999fbe79a88194088cddb1a1258fe62518d8c952c49/pymupdf_layout-2.2-py3-none-any.whl", hash = "sha256:098d17df7d7904fe1454a7d605539fd1d9098b876fd881b922fd9f8367245d5c", size = 1043, upload-time = "2026-11-25T23:20:00.111Z" },
+]
+
+[[package]]
+name = "pymupdf-stubs"
+version = "2.2.post2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pymupdf" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/72/ae/0e0bcb1b498aeae4c1d05520013e211981810e00b7241e1357cbee266ad3/pymupdf_stubs-2.2.post2.tar.gz", hash = "sha256:5664754ca1a735e08b2490e60c09ccc997b08d0c83521d8cc46e66ba6c7c98c4", size = 12205, upload-time = "2026-12-07T11:43:49.017Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/92/86/9ceded19801791f7d5ed2e24a02c9d12a0ae9744f2405852421497c99c63/pymupdf_stubs-2.2.post2-py3-none-any.whl", hash = "sha256:42e8b11c1aaf20a8635161007af908e6d0185945f31b244f510da54f7bbb8f7d", size = 13323, upload-time = "2026-12-07T11:43:48.025Z" },
 ]
 
 [[package]]

@@ -36,6 +36,7 @@ dev = [
     "mypy>=2.4.1",
     "pre-commit>=4.7.0",
     "pydantic>=2.14.4",
+    "pymupdf-stubs==2.2.post2",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.8",

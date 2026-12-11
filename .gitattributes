@@ -1,0 +1,6 @@
+# Generated test fixtures are opaque binaries: no text conversion, no CRLF munging.
+tests/fixtures/*.pdf binary
+tests/fixtures/*.png binary
+tests/fixtures/*.tiff binary
+tests/fixtures/*.xlsx binary
+tests/fixtures/*.xls binary
