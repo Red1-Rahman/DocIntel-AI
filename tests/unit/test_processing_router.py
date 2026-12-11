@@ -16,7 +16,7 @@ from docintel.core.errors import (
     UnsupportedFileType,
 )
 from docintel.ingestion.sniff import DocType
-from docintel.processing import router
+from docintel.processing import ocr, router
 from docintel.processing.router import PagePipeline, TablePipeline, route
 from docintel.processing.types import OcrResult, PageSource
 
@@ -114,3 +114,39 @@ def test_route_wraps_default_engine_with_cache(
     assert len(pages) == 1
     assert len(fake.calls) == 1
     assert len(list(tmp_path.glob("*.json"))) == 1  # OCR output was cached
+
+
+def test_route_separates_cache_namespaces_for_registered_engines(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    calls: list[str] = []
+
+    class UnkeyedEngine:
+        def __init__(self, label: str) -> None:
+            self.label = label
+
+        def recognize(self, image: Image.Image) -> OcrResult:
+            calls.append(self.label)
+            return OcrResult(text=self.label, words=())
+
+    monkeypatch.setitem(
+        ocr._ENGINE_FACTORIES, "review-first", lambda _timeout: UnkeyedEngine("first")
+    )
+    monkeypatch.setitem(
+        ocr._ENGINE_FACTORIES, "review-second", lambda _timeout: UnkeyedEngine("second")
+    )
+    settings = Settings(ocr_engine="review-first", ocr_cache_dir=str(tmp_path))
+    monkeypatch.setattr(router, "get_settings", lambda: settings)
+
+    first = route(FIXTURES / "scanned.pdf")
+    assert isinstance(first, PagePipeline)
+    first_page = next(iter(first.pages))
+    settings = Settings(ocr_engine="review-second", ocr_cache_dir=str(tmp_path))
+    second = route(FIXTURES / "scanned.pdf")
+    assert isinstance(second, PagePipeline)
+    second_page = next(iter(second.pages))
+
+    assert first_page.text == "first"
+    assert second_page.text == "second"
+    assert calls == ["first", "second"]
+    assert len(list(tmp_path.glob("*.json"))) == 2

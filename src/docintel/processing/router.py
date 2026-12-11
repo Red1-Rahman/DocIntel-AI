@@ -96,7 +96,10 @@ def _engine(injected: OcrEngine | None, cfg: Settings) -> OcrEngine:
     if injected is not None:
         return injected
     raw = create_engine(cfg.ocr_engine, timeout_seconds=cfg.ocr_timeout_seconds)
-    return CachedOcrEngine(raw, cfg.ocr_cache_dir)
+    namespace = getattr(raw, "cache_key", None)
+    if namespace is None:
+        namespace = cfg.ocr_engine.strip().casefold()
+    return CachedOcrEngine(raw, cfg.ocr_cache_dir, namespace=namespace)
 
 
 def _read_sample(path: Path) -> bytes:
