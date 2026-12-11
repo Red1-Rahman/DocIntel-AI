@@ -23,17 +23,27 @@ worker = [
     "taskiq-redis>=1.2.4",
 ]
 ocr = [
+    "charset-normalizer>=3.4",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "pillow>=11.0",
+    "pytesseract>=0.3.13",
     "pymupdf>=2.2",
+    "xlrd>=2.0.1",
 ]
 eval = []
 dev = [
     "mypy>=2.4.1",
+    "pandas-stubs>=3.1.2.261202",
     "pre-commit>=4.7.0",
     "pydantic>=2.14.4",
+    "pymupdf-stubs==2.2.post2",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.8",
     "testcontainers[postgres]>=4.9",
+    "types-openpyxl>=3.1.5.20261204",
+    "types-xlrd>=2.0.0.20261206",
 ]
 
 [build-system]
@@ -68,6 +78,11 @@ mypy_path = "src"
 [[tool.mypy.overrides]]
 module = ["tests.*"]
 disallow_untyped_decorators = false
+
+[[tool.mypy.overrides]]
+# pytesseract ships no py.typed and no stub package exists on PyPI.
+module = ["pytesseract"]
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 minversion = "8.0"
