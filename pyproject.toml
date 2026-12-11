@@ -79,6 +79,11 @@ mypy_path = "src"
 module = ["tests.*"]
 disallow_untyped_decorators = false
 
+[[tool.mypy.overrides]]
+# pytesseract ships no py.typed and no stub package exists on PyPI.
+module = ["pytesseract"]
+ignore_missing_imports = true
+
 [tool.pytest.ini_options]
 minversion = "8.0"
 testpaths = ["tests"]

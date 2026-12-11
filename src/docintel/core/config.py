@@ -18,6 +18,9 @@ class Settings(BaseSettings):
     max_image_pixels: int = 100_000_000
     max_zip_uncompressed_mb: int = 500
     max_zip_entries: int = 2000
+    ocr_engine: str = "tesseract"
+    ocr_timeout_seconds: int = 60
+    ocr_cache_dir: str = "storage/ocr_cache"
 
 
 @lru_cache
