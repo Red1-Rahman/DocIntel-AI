@@ -1,5 +1,7 @@
 """Unit tests for the tabular readers: xlsx, xls, csv, header detection, text."""
 
+import re
+import zipfile
 from pathlib import Path
 
 import openpyxl
@@ -8,6 +10,7 @@ import pytest
 
 from docintel.core.errors import CorruptFile, EmptyDocument, UnsupportedFileType
 from docintel.ingestion.sniff import DocType
+from docintel.processing import tabular as tabular_module
 from docintel.processing.tabular import (
     detect_header_row,
     read_csv,
@@ -150,6 +153,33 @@ def test_xlsx_rejects_dimensions_that_would_expand_too_far(tmp_path: Path) -> No
     worksheet.cell(row=1_000_001, column=1, value="distant")
     workbook.save(path)
 
+    with pytest.raises(CorruptFile, match="cell limit"):
+        read_xlsx(path)
+
+
+def test_xlsx_limits_iteration_when_dimensions_are_missing(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    source_path = tmp_path / "with-dimensions.xlsx"
+    workbook = openpyxl.Workbook()
+    worksheet = workbook.active
+    assert worksheet is not None
+    worksheet["A10"] = "distant"
+    workbook.save(source_path)
+
+    path = tmp_path / "without-dimensions.xlsx"
+    with (
+        zipfile.ZipFile(source_path) as source,
+        zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as target,
+    ):
+        for item in source.infolist():
+            contents = source.read(item.filename)
+            if item.filename == "xl/worksheets/sheet1.xml":
+                contents = re.sub(rb"<dimension[^>]*/>", b"", contents)
+                assert b"<dimension" not in contents
+            target.writestr(item, contents)
+
+    monkeypatch.setattr(tabular_module, "_MAX_XLSX_CELLS", 5)
     with pytest.raises(CorruptFile, match="cell limit"):
         read_xlsx(path)
 

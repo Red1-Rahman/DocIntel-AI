@@ -70,9 +70,16 @@ def read_xlsx(path: str | Path) -> TabularDocument:
         for worksheet in workbook.worksheets:
             if (worksheet.max_row or 0) * (worksheet.max_column or 0) > _MAX_XLSX_CELLS:
                 raise CorruptFile(f"xlsx sheet {worksheet.title!r} exceeds the cell limit")
-            rows = [
-                [_cell(value) for value in row] for row in worksheet.iter_rows(values_only=True)
-            ]
+            unknown_dimensions = worksheet.max_row is None or worksheet.max_column is None
+            rows: list[list[str]] = []
+            iterated_cells = 0
+            for row in worksheet.iter_rows(values_only=True):
+                if unknown_dimensions:
+                    # Empty rows still consume memory when metadata omits the sheet bounds.
+                    iterated_cells += max(1, len(row))
+                    if iterated_cells > _MAX_XLSX_CELLS:
+                        raise CorruptFile(f"xlsx sheet {worksheet.title!r} exceeds the cell limit")
+                rows.append([_cell(value) for value in row])
             table = _to_table(worksheet.title, rows)
             if table is None:
                 empty_sheets.append(worksheet.title)
