@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+import openpyxl
 import pandas
 import pytest
 
@@ -54,6 +55,16 @@ def test_latin1_csv_decodes_accents_and_sniffs_semicolon() -> None:
     assert table.rows[0] == ("Éléphant SAS", "été à Paris", "1234,56")
 
 
+def test_csv_preserves_carriage_returns_inside_quoted_fields(tmp_path: Path) -> None:
+    path = tmp_path / "carriage.csv"
+    path.write_bytes(b'Name,Notes\rAlice,"line one\rline two"\r')
+
+    table = read_csv(path).tables[0]
+
+    assert table.columns == ("Name", "Notes")
+    assert table.rows == (("Alice", "line one\rline two"),)
+
+
 def test_utf8_csv_reads_with_default_comma(tmp_path: Path) -> None:
     path = tmp_path / "utf8.csv"
     path.write_text("Name,Amount\nÜnïcödé,42\n", encoding="utf-8")
@@ -96,10 +107,14 @@ def test_xls_reader_builds_tables_and_records_empty_sheets(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     frame = pandas.DataFrame(
-        {
-            "Invoice": ["ACME", "Globex", "Initech", "Umbrella"],
-            "Total": [1234.5, 99.0, float("nan"), pandas.NaT],
-        }
+        [
+            ["Invoice", "", "Total"],
+            ["ACME", "", 1234.5],
+            ["Globex", "", 99.0],
+            ["Initech", "", float("nan")],
+            ["Umbrella", "", pandas.NaT],
+        ],
+        dtype=object,
     )
     blank = pandas.DataFrame()
     monkeypatch.setattr(
@@ -110,14 +125,33 @@ def test_xls_reader_builds_tables_and_records_empty_sheets(
     doc = read_xls(FIXTURES / "latin1.csv")  # path never opened: read_excel is mocked
     assert doc.empty_sheets == ("Blank",)
     table = doc.tables[0]
-    assert table.columns == ("Invoice", "Total")
+    assert table.columns == ("Invoice", "col_2", "Total")
     assert table.rows == (
-        ("ACME", "1234.5"),
-        ("Globex", "99"),
-        ("Initech", ""),
-        ("Umbrella", ""),
+        ("ACME", "", "1234.5"),
+        ("Globex", "", "99"),
+        ("Initech", "", ""),
+        ("Umbrella", "", ""),
     )
     assert table.row_count == 4
+
+
+def test_xls_preserves_raw_headers_and_leading_zero_identifiers() -> None:
+    table = read_xls(FIXTURES / "leading_zero.xls").tables[0]
+
+    assert table.columns == ("Invoice", "col_2", "Total")
+    assert table.rows == (("00123", "Widget", "42"),)
+
+
+def test_xlsx_rejects_dimensions_that_would_expand_too_far(tmp_path: Path) -> None:
+    path = tmp_path / "sparse.xlsx"
+    workbook = openpyxl.Workbook()
+    worksheet = workbook.active
+    assert worksheet is not None
+    worksheet.cell(row=1_000_001, column=1, value="distant")
+    workbook.save(path)
+
+    with pytest.raises(CorruptFile, match="cell limit"):
+        read_xlsx(path)
 
 
 def test_render_table_text() -> None:

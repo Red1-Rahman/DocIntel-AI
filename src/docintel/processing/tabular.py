@@ -43,6 +43,8 @@ _WESTERN_ENCODINGS: Final = frozenset(
 )
 #: How much text the CSV delimiter sniffer sees at most.
 _SNIFF_SAMPLE_CHARS: Final = 32_768
+#: Bound rectangular expansion when a workbook declares distant populated cells.
+_MAX_XLSX_CELLS: Final = 1_000_000
 
 
 def read_tabular(path: str | Path, doc_type: DocType) -> TabularDocument:
@@ -66,6 +68,8 @@ def read_xlsx(path: str | Path) -> TabularDocument:
     empty_sheets: list[str] = []
     try:
         for worksheet in workbook.worksheets:
+            if (worksheet.max_row or 0) * (worksheet.max_column or 0) > _MAX_XLSX_CELLS:
+                raise CorruptFile(f"xlsx sheet {worksheet.title!r} exceeds the cell limit")
             rows = [
                 [_cell(value) for value in row] for row in worksheet.iter_rows(values_only=True)
             ]
@@ -86,18 +90,23 @@ def read_xlsx(path: str | Path) -> TabularDocument:
 def read_xls(path: str | Path) -> TabularDocument:
     """Read every sheet of a legacy .xls workbook as strings."""
     try:
-        frames = pandas.read_excel(str(path), sheet_name=None, engine="xlrd", keep_default_na=False)
+        frames = pandas.read_excel(
+            str(path),
+            sheet_name=None,
+            engine="xlrd",
+            header=None,
+            dtype=object,
+            keep_default_na=False,
+        )
     except READ_ERRORS as exc:
         raise CorruptFile(f"cannot read xls: {exc}") from exc
     tables: list[SheetTable] = []
     empty_sheets: list[str] = []
     for sheet_name, frame in frames.items():
-        # pandas hands us data rows only; rebuild the header row from the columns
-        rows = [[str(column) for column in frame.columns]]
-        rows.extend(
+        rows = [
             [_cell(value) for value in record]
             for record in frame.itertuples(index=False, name=None)
-        )
+        ]
         table = _to_table(str(sheet_name), rows)
         if table is None:
             empty_sheets.append(str(sheet_name))
@@ -116,7 +125,7 @@ def read_csv(path: str | Path) -> TabularDocument:
     except csv.Error:
         dialect = csv.excel
     try:
-        rows = [row for row in csv.reader(io.StringIO(text), dialect)]
+        rows = [row for row in csv.reader(io.StringIO(text, newline=""), dialect)]
     except csv.Error as exc:
         raise CorruptFile(f"cannot read csv: {exc}") from exc
     if not _has_content(rows):
