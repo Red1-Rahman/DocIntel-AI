@@ -15,26 +15,11 @@ from docintel.core.errors import (
     PasswordProtected,
 )
 from docintel.processing.pdf import iter_pdf_pages
-from docintel.processing.types import OcrResult, PageSource, Word
+from docintel.processing.types import PageSource
+
+from .fake_ocr import FakeOcrEngine
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures"
-
-
-class FakeOcrEngine:
-    """Fixed output; records the size of every image it is asked to read."""
-
-    def __init__(self) -> None:
-        self.calls: list[tuple[int, int]] = []
-
-    def recognize(self, image: Image.Image) -> OcrResult:
-        self.calls.append(image.size)
-        return OcrResult(
-            text="ocr rendered text for the page",
-            words=(
-                Word("ocr", 0.9, (0.0, 0.0, 10.0, 10.0)),
-                Word("page", 1.0, (12.0, 0.0, 22.0, 10.0)),
-            ),
-        )
 
 
 def test_digital_pdf_yields_text_layer_pages() -> None:

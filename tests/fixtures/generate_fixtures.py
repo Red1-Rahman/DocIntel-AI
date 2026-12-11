@@ -5,6 +5,8 @@ Every committed fixture stays well under 200 KB.
 """
 
 import io
+import struct
+import zlib
 from pathlib import Path
 
 import pymupdf
@@ -94,6 +96,48 @@ def make_fake_executable_pdf(path: Path) -> None:
     path.write_bytes(b"MZ\x90\x00" + b"\x00" * 60)
 
 
+def make_rotated_png(path: Path) -> None:
+    """400x200 PNG tagged with EXIF orientation 6 (rotate 90 CW to display)."""
+    image = Image.new("RGB", (400, 200), (255, 255, 255))
+    font = ImageFont.load_default(size=40)
+    ImageDraw.Draw(image).text((20, 70), "ROTATED", fill=(0, 0, 0), font=font)
+    exif = Image.Exif()
+    exif[274] = 6  # Orientation
+    image.save(path, exif=exif)
+
+
+def make_three_frame_tiff(path: Path) -> None:
+    """Three-frame grayscale TIFF: each frame must become one page."""
+    frames = [Image.new("L", (320, 240), shade) for shade in (32, 128, 224)]
+    frames[0].save(
+        path, format="TIFF", save_all=True, append_images=frames[1:], compression="tiff_lzw"
+    )
+
+
+def make_one_pixel_png(path: Path) -> None:
+    """Smallest valid image; must still process without crashing."""
+    Image.new("L", (1, 1), 0).save(path)
+
+
+def make_truncated_png(path: Path) -> None:
+    """First half of the rotated PNG: header parses, pixel data is cut off."""
+    data = (FIXTURES_DIR / "rotated.png").read_bytes()
+    path.write_bytes(data[: len(data) // 2])
+
+
+def make_huge_dimension_png(path: Path) -> None:
+    """PNG header declaring 60000x60000 pixels: a decompression bomb."""
+    signature = b"\x89PNG\r\n\x1a\n"
+    ihdr_data = struct.pack(">IIBBBBB", 60_000, 60_000, 8, 0, 0, 0, 0)
+    chunk = (
+        struct.pack(">I", 13)
+        + b"IHDR"
+        + ihdr_data
+        + struct.pack(">I", zlib.crc32(b"IHDR" + ihdr_data))
+    )
+    path.write_bytes(signature + chunk)
+
+
 def main() -> None:
     FIXTURES_DIR.mkdir(parents=True, exist_ok=True)
     make_digital_pdf(FIXTURES_DIR / "digital.pdf")
@@ -103,7 +147,14 @@ def main() -> None:
     make_truncated_pdf(FIXTURES_DIR / "truncated.pdf")
     make_zero_byte_pdf(FIXTURES_DIR / "zero_byte.pdf")
     make_fake_executable_pdf(FIXTURES_DIR / "fake_executable.pdf")
-    for fixture in sorted(FIXTURES_DIR.glob("*.pdf")):
+    make_rotated_png(FIXTURES_DIR / "rotated.png")
+    make_three_frame_tiff(FIXTURES_DIR / "three_frame.tiff")
+    make_one_pixel_png(FIXTURES_DIR / "one_pixel.png")
+    make_truncated_png(FIXTURES_DIR / "truncated.png")
+    make_huge_dimension_png(FIXTURES_DIR / "huge_dimension.png")
+    for fixture in sorted(FIXTURES_DIR.glob("*.*")):
+        if fixture.suffix == ".py":
+            continue
         size = fixture.stat().st_size
         if size >= 200_000:
             raise SystemExit(f"{fixture.name} is {size} bytes (limit 200 KB)")
