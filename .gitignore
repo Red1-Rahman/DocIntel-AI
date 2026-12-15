@@ -266,3 +266,10 @@ Thumbs.db
 
 .coverage
 htmlcov/
+
+
+dist/
+build/
+.venv/
+*.py[cod]
+*.egg-info/
