@@ -262,3 +262,7 @@ eval/datasets/generated/
 .idea/
 .DS_Store
 Thumbs.db
+
+
+.coverage
+htmlcov/
