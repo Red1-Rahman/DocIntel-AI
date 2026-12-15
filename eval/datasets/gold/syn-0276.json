@@ -1,0 +1,297 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Bartlett, Brown and Martinez",
+    "page": 1,
+    "value": "Bartlett, Brown and Martinez"
+  },
+  "doc_id": "syn-0276",
+  "expected_issue_codes": [],
+  "file": "syn-0276.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "13.09.2026",
+    "page": 1,
+    "value": "2026-09-13"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00255",
+    "page": 1,
+    "value": "INV-2026-00255"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "27,44",
+        "page": 1,
+        "value": "27.44"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13,72",
+        "page": 1,
+        "value": "13.72"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "389,88",
+        "page": 1,
+        "value": "389.88"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "64,98",
+        "page": 1,
+        "value": "64.98"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3.182,40",
+        "page": 1,
+        "value": "3182.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "795,60",
+        "page": 1,
+        "value": "795.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3.510,00",
+        "page": 1,
+        "value": "3510.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "702,00",
+        "page": 1,
+        "value": "702.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "104,50",
+        "page": 1,
+        "value": "104.50"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "104,50",
+        "page": 1,
+        "value": "104.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "203,16",
+        "page": 1,
+        "value": "203.16"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "67,72",
+        "page": 1,
+        "value": "67.72"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "120,78",
+        "page": 1,
+        "value": "120.78"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13,42",
+        "page": 1,
+        "value": "13.42"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3.003,00",
+        "page": 1,
+        "value": "3003.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "500,50",
+        "page": 1,
+        "value": "500.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "166,14",
+        "page": 1,
+        "value": "166.14"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "83,07",
+        "page": 1,
+        "value": "83.07"
+      }
+    }
+  ],
+  "number_style": "eu",
+  "pages": [
+    1,
+    2
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "10.707,30",
+    "page": 1,
+    "value": "10707.30"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Matthews, Saunders and Anderson",
+    "page": 1,
+    "value": "Matthews, Saunders and Anderson"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "1.070,73",
+    "page": 1,
+    "value": "1070.73"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "11.778,03",
+    "page": 1,
+    "value": "11778.03"
+  }
+}

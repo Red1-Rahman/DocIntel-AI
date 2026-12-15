@@ -1,0 +1,426 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Mendez and Sons",
+    "page": 1,
+    "value": "Mendez and Sons"
+  },
+  "doc_id": "syn-0246",
+  "expected_issue_codes": [],
+  "file": "syn-0246.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "09/10/2026",
+    "page": 1,
+    "value": "2026-09-10"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00227",
+    "page": 1,
+    "value": "INV-2026-00227"
+  },
+  "layout": "letterhead",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "293.52",
+        "page": 1,
+        "value": "293.52"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "97.84",
+        "page": 1,
+        "value": "97.84"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "646.38",
+        "page": 1,
+        "value": "646.38"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "71.82",
+        "page": 1,
+        "value": "71.82"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "197.52",
+        "page": 1,
+        "value": "197.52"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "98.76",
+        "page": 1,
+        "value": "98.76"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "53.12",
+        "page": 1,
+        "value": "53.12"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13.28",
+        "page": 1,
+        "value": "13.28"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "170.73",
+        "page": 1,
+        "value": "170.73"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "24.39",
+        "page": 1,
+        "value": "24.39"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "174.00",
+        "page": 1,
+        "value": "174.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "29.00",
+        "page": 1,
+        "value": "29.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "133.03",
+        "page": 1,
+        "value": "133.03"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "133.03",
+        "page": 1,
+        "value": "133.03"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,433.60",
+        "page": 1,
+        "value": "2433.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "811.20",
+        "page": 1,
+        "value": "811.20"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "391.36",
+        "page": 1,
+        "value": "391.36"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "97.84",
+        "page": 1,
+        "value": "97.84"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,766.40",
+        "page": 1,
+        "value": "1766.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "294.40",
+        "page": 1,
+        "value": "294.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,035.20",
+        "page": 1,
+        "value": "2035.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "339.20",
+        "page": 1,
+        "value": "339.20"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "782.80",
+        "page": 1,
+        "value": "782.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "97.85",
+        "page": 1,
+        "value": "97.85"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "84.06",
+        "page": 1,
+        "value": "84.06"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "14.01",
+        "page": 1,
+        "value": "14.01"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,920.00",
+        "page": 1,
+        "value": "1920.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "480.00",
+        "page": 1,
+        "value": "480.00"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "11,081.72",
+    "page": 1,
+    "value": "11081.72"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Andrews, Higgins and Carter",
+    "page": 1,
+    "value": "Andrews, Higgins and Carter"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "2,216.34",
+    "page": 1,
+    "value": "2216.34"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "13,298.06",
+    "page": 1,
+    "value": "13298.06"
+  }
+}

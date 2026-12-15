@@ -1,0 +1,426 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Flowers, Martin and Kelly",
+    "page": 1,
+    "value": "Flowers, Martin and Kelly"
+  },
+  "doc_id": "syn-0009",
+  "expected_issue_codes": [],
+  "file": "syn-0008.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "14.11.2026",
+    "page": 1,
+    "value": "2026-11-14"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00008",
+    "page": 1,
+    "value": "INV-2026-00008"
+  },
+  "layout": "classic",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "897,12",
+        "page": 1,
+        "value": "897.12"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "99,68",
+        "page": 1,
+        "value": "99.68"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "156,76",
+        "page": 1,
+        "value": "156.76"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "39,19",
+        "page": 1,
+        "value": "39.19"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "369,20",
+        "page": 1,
+        "value": "369.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "92,30",
+        "page": 1,
+        "value": "92.30"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "734,40",
+        "page": 1,
+        "value": "734.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "244,80",
+        "page": 1,
+        "value": "244.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "507,65",
+        "page": 1,
+        "value": "507.65"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "101,53",
+        "page": 1,
+        "value": "101.53"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "136,80",
+        "page": 1,
+        "value": "136.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "68,40",
+        "page": 1,
+        "value": "68.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "197,60",
+        "page": 1,
+        "value": "197.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "98,80",
+        "page": 1,
+        "value": "98.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2.054,40",
+        "page": 1,
+        "value": "2054.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "513,60",
+        "page": 1,
+        "value": "513.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1.617,00",
+        "page": 1,
+        "value": "1617.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "539,00",
+        "page": 1,
+        "value": "539.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "147,16",
+        "page": 1,
+        "value": "147.16"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "36,79",
+        "page": 1,
+        "value": "36.79"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "118,77",
+        "page": 1,
+        "value": "118.77"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "39,59",
+        "page": 1,
+        "value": "39.59"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "365,95",
+        "page": 1,
+        "value": "365.95"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "73,19",
+        "page": 1,
+        "value": "73.19"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "7.722,00",
+        "page": 1,
+        "value": "7722.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "858,00",
+        "page": 1,
+        "value": "858.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "508,25",
+        "page": 1,
+        "value": "508.25"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "101,65",
+        "page": 1,
+        "value": "101.65"
+      }
+    }
+  ],
+  "number_style": "eu",
+  "pages": [
+    2
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "15.533,06",
+    "page": 1,
+    "value": "15533.06"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "James Group",
+    "page": 1,
+    "value": "James Group"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "0,00",
+    "page": 1,
+    "value": "0.00"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "15.533,06",
+    "page": 1,
+    "value": "15533.06"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Huber, Hill and Weber",
+    "page": 1,
+    "value": "Huber, Hill and Weber"
+  },
+  "doc_id": "syn-0278",
+  "expected_issue_codes": [
+    "missing_invoice_number"
+  ],
+  "file": "syn-0278.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "01/23/2026",
+    "page": 1,
+    "value": "2026-01-23"
+  },
+  "invoice_number": {
+    "confidence": 0.0,
+    "evidence": null,
+    "page": 1,
+    "value": null
+  },
+  "layout": "compact",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "188.10",
+        "page": 1,
+        "value": "188.10"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "94.05",
+        "page": 1,
+        "value": "94.05"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,680.00",
+        "page": 1,
+        "value": "1680.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "240.00",
+        "page": 1,
+        "value": "240.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "684.00",
+        "page": 1,
+        "value": "684.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "228.00",
+        "page": 1,
+        "value": "228.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,622.40",
+        "page": 1,
+        "value": "1622.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "811.20",
+        "page": 1,
+        "value": "811.20"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "scanned",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "4,174.50",
+    "page": 1,
+    "value": "4174.50"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Jacobson, Singleton and King",
+    "page": 1,
+    "value": "Jacobson, Singleton and King"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "208.73",
+    "page": 1,
+    "value": "208.73"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,383.23",
+    "page": 1,
+    "value": "4383.23"
+  }
+}

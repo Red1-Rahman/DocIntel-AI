@@ -1,0 +1,140 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Gutierrez Group",
+    "page": 1,
+    "value": "Gutierrez Group"
+  },
+  "doc_id": "syn-0187",
+  "expected_issue_codes": [],
+  "file": "syn-0187.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "12/17/2026",
+    "page": 1,
+    "value": "2026-12-17"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00173",
+    "page": 1,
+    "value": "REF-2026-00173"
+  },
+  "layout": "letterhead",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "299.25",
+        "page": 1,
+        "value": "299.25"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "99.75",
+        "page": 1,
+        "value": "99.75"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "163.16",
+        "page": 1,
+        "value": "163.16"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "40.79",
+        "page": 1,
+        "value": "40.79"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "193.48",
+        "page": 1,
+        "value": "193.48"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "27.64",
+        "page": 1,
+        "value": "27.64"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "655.89",
+    "page": 1,
+    "value": "655.89"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Le, Lewis and Hayes",
+    "page": 1,
+    "value": "Le, Lewis and Hayes"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "131.18",
+    "page": 1,
+    "value": "131.18"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "787.07",
+    "page": 1,
+    "value": "787.07"
+  }
+}

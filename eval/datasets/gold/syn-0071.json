@@ -1,0 +1,322 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Chambers and Sons",
+    "page": 1,
+    "value": "Chambers and Sons"
+  },
+  "doc_id": "syn-0071",
+  "expected_issue_codes": [],
+  "file": "syn-0071.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "08/09/2026",
+    "page": 1,
+    "value": "2026-08-09"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00065",
+    "page": 1,
+    "value": "SINV-2026-00065"
+  },
+  "layout": "compact",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "174.36",
+        "page": 1,
+        "value": "174.36"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "43.59",
+        "page": 1,
+        "value": "43.59"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "205.20",
+        "page": 1,
+        "value": "205.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "68.40",
+        "page": 1,
+        "value": "68.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "73.75",
+        "page": 1,
+        "value": "73.75"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "14.75",
+        "page": 1,
+        "value": "14.75"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "238.48",
+        "page": 1,
+        "value": "238.48"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "29.81",
+        "page": 1,
+        "value": "29.81"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,539.60",
+        "page": 1,
+        "value": "4539.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "756.60",
+        "page": 1,
+        "value": "756.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "101.22",
+        "page": 1,
+        "value": "101.22"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "14.46",
+        "page": 1,
+        "value": "14.46"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "148.76",
+        "page": 1,
+        "value": "148.76"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "37.19",
+        "page": 1,
+        "value": "37.19"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,503.80",
+        "page": 1,
+        "value": "2503.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "834.60",
+        "page": 1,
+        "value": "834.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "98.76",
+        "page": 1,
+        "value": "98.76"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "98.76",
+        "page": 1,
+        "value": "98.76"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "112.72",
+        "page": 1,
+        "value": "112.72"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "28.18",
+        "page": 1,
+        "value": "28.18"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "8,196.65",
+    "page": 1,
+    "value": "8196.65"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Harvey, Davis and Crane",
+    "page": 1,
+    "value": "Harvey, Davis and Crane"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "819.67",
+    "page": 1,
+    "value": "819.67"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "9,016.32",
+    "page": 1,
+    "value": "9016.32"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Morrison-Short",
+    "page": 1,
+    "value": "Morrison-Short"
+  },
+  "doc_id": "syn-0257",
+  "expected_issue_codes": [],
+  "file": "syn-0257.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "07/31/2026",
+    "page": 1,
+    "value": "2026-07-31"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "BILL-2026-00238",
+    "page": 1,
+    "value": "BILL-2026-00238"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "626.71",
+        "page": 1,
+        "value": "626.71"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "89.53",
+        "page": 1,
+        "value": "89.53"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "126.24",
+        "page": 1,
+        "value": "126.24"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "15.78",
+        "page": 1,
+        "value": "15.78"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,708.00",
+        "page": 1,
+        "value": "4708.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "588.50",
+        "page": 1,
+        "value": "588.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,354.00",
+        "page": 1,
+        "value": "2354.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "588.50",
+        "page": 1,
+        "value": "588.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "94.99",
+        "page": 1,
+        "value": "94.99"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13.57",
+        "page": 1,
+        "value": "13.57"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "poor",
+  "source": "scanned",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "7,909.94",
+    "page": 1,
+    "value": "7909.94"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Acosta Inc",
+    "page": 1,
+    "value": "Acosta Inc"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "1,581.99",
+    "page": 1,
+    "value": "1581.99"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "9,491.93",
+    "page": 1,
+    "value": "9491.93"
+  }
+}

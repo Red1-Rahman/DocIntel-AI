@@ -1,0 +1,192 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Medina-Navarro",
+    "page": 1,
+    "value": "Medina-Navarro"
+  },
+  "doc_id": "syn-0084",
+  "expected_issue_codes": [],
+  "file": "syn-0084.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "02/08/2026",
+    "page": 1,
+    "value": "2026-02-08"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00078",
+    "page": 1,
+    "value": "SINV-2026-00078"
+  },
+  "layout": "modern",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,176.20",
+        "page": 1,
+        "value": "2176.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "725.40",
+        "page": 1,
+        "value": "725.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,648.00",
+        "page": 1,
+        "value": "3648.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "456.00",
+        "page": 1,
+        "value": "456.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "478.80",
+        "page": 1,
+        "value": "478.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "68.40",
+        "page": 1,
+        "value": "68.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,081.60",
+        "page": 1,
+        "value": "3081.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "513.60",
+        "page": 1,
+        "value": "513.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "652.60",
+        "page": 1,
+        "value": "652.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "130.52",
+        "page": 1,
+        "value": "130.52"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "10,037.20",
+    "page": 1,
+    "value": "10037.20"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Castaneda-Ashley",
+    "page": 1,
+    "value": "Castaneda-Ashley"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "1,003.72",
+    "page": 1,
+    "value": "1003.72"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "11,040.92",
+    "page": 1,
+    "value": "11040.92"
+  }
+}

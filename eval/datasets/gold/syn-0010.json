@@ -1,0 +1,297 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Reid, Ferguson and Sanchez",
+    "page": 1,
+    "value": "Reid, Ferguson and Sanchez"
+  },
+  "doc_id": "syn-0010",
+  "expected_issue_codes": [],
+  "file": "syn-0008.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "11.10.2026",
+    "page": 1,
+    "value": "2026-10-11"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00009",
+    "page": 1,
+    "value": "SINV-2026-00009"
+  },
+  "layout": "classic",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1.046,40",
+        "page": 1,
+        "value": "1046.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "261,60",
+        "page": 1,
+        "value": "261.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "108,40",
+        "page": 1,
+        "value": "108.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "27,10",
+        "page": 1,
+        "value": "27.10"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "507,65",
+        "page": 1,
+        "value": "507.65"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "101,53",
+        "page": 1,
+        "value": "101.53"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2.887,50",
+        "page": 1,
+        "value": "2887.50"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "577,50",
+        "page": 1,
+        "value": "577.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "611,80",
+        "page": 1,
+        "value": "611.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "87,40",
+        "page": 1,
+        "value": "87.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "218,40",
+        "page": 1,
+        "value": "218.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "218,40",
+        "page": 1,
+        "value": "218.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "187,95",
+        "page": 1,
+        "value": "187.95"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "37,59",
+        "page": 1,
+        "value": "37.59"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2.995,20",
+        "page": 1,
+        "value": "2995.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "332,80",
+        "page": 1,
+        "value": "332.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "251,19",
+        "page": 1,
+        "value": "251.19"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "27,91",
+        "page": 1,
+        "value": "27.91"
+      }
+    }
+  ],
+  "number_style": "eu",
+  "pages": [
+    3,
+    4
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "8.814,49",
+    "page": 1,
+    "value": "8814.49"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Adams, Zuniga and Wong",
+    "page": 1,
+    "value": "Adams, Zuniga and Wong"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "0,00",
+    "page": 1,
+    "value": "0.00"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "8.814,49",
+    "page": 1,
+    "value": "8814.49"
+  }
+}

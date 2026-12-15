@@ -1,0 +1,141 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Diaz Inc",
+    "page": 1,
+    "value": "Diaz Inc"
+  },
+  "doc_id": "syn-0065",
+  "expected_issue_codes": [],
+  "file": "syn-0064.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "08/12/2026",
+    "page": 1,
+    "value": "2026-08-12"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00060",
+    "page": 1,
+    "value": "SINV-2026-00060"
+  },
+  "layout": "classic",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "305.13",
+        "page": 1,
+        "value": "305.13"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "43.59",
+        "page": 1,
+        "value": "43.59"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "179.95",
+        "page": 1,
+        "value": "179.95"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "35.99",
+        "page": 1,
+        "value": "35.99"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "287.28",
+        "page": 1,
+        "value": "287.28"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "71.82",
+        "page": 1,
+        "value": "71.82"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    2,
+    3
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "772.36",
+    "page": 1,
+    "value": "772.36"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Mcdaniel, Bentley and Mclaughlin",
+    "page": 1,
+    "value": "Mcdaniel, Bentley and Mclaughlin"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "57.93",
+    "page": 1,
+    "value": "57.93"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "830.29",
+    "page": 1,
+    "value": "830.29"
+  }
+}

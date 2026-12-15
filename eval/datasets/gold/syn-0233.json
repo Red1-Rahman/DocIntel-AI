@@ -1,0 +1,114 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Young-Allen",
+    "page": 1,
+    "value": "Young-Allen"
+  },
+  "doc_id": "syn-0233",
+  "expected_issue_codes": [],
+  "file": "syn-0233.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "02/21/2026",
+    "page": 1,
+    "value": "2026-02-21"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00215",
+    "page": 1,
+    "value": "INV-2026-00215"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "216.00",
+        "page": 1,
+        "value": "216.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "216.00",
+        "page": 1,
+        "value": "216.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,147.20",
+        "page": 1,
+        "value": "4147.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "460.80",
+        "page": 1,
+        "value": "460.80"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "4,363.20",
+    "page": 1,
+    "value": "4363.20"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Bishop-Goodwin",
+    "page": 1,
+    "value": "Bishop-Goodwin"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "0.00",
+    "page": 1,
+    "value": "0.00"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,363.20",
+    "page": 1,
+    "value": "4363.20"
+  }
+}

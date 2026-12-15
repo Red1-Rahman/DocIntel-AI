@@ -1,0 +1,88 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Graham Group",
+    "page": 1,
+    "value": "Graham Group"
+  },
+  "doc_id": "syn-0209",
+  "expected_issue_codes": [],
+  "file": "syn-0209.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "11/08/2026",
+    "page": 1,
+    "value": "2026-11-08"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00193",
+    "page": 1,
+    "value": "REF-2026-00193"
+  },
+  "layout": "classic",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "631.75",
+        "page": 1,
+        "value": "631.75"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "90.25",
+        "page": 1,
+        "value": "90.25"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "631.75",
+    "page": 1,
+    "value": "631.75"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Kim Inc",
+    "page": 1,
+    "value": "Kim Inc"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "126.35",
+    "page": 1,
+    "value": "126.35"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "758.10",
+    "page": 1,
+    "value": "758.10"
+  }
+}

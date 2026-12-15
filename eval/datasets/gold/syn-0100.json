@@ -1,0 +1,244 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Adams, Christian and Rivas",
+    "page": 1,
+    "value": "Adams, Christian and Rivas"
+  },
+  "doc_id": "syn-0100",
+  "expected_issue_codes": [],
+  "file": "syn-0100.xlsx",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "08/31/2026",
+    "page": 1,
+    "value": "2026-08-31"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00093",
+    "page": 1,
+    "value": "SINV-2026-00093"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "29.81",
+        "page": 1,
+        "value": "29.81"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "29.81",
+        "page": 1,
+        "value": "29.81"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "494.40",
+        "page": 1,
+        "value": "494.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "247.20",
+        "page": 1,
+        "value": "247.20"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "489.20",
+        "page": 1,
+        "value": "489.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "97.84",
+        "page": 1,
+        "value": "97.84"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,550.60",
+        "page": 1,
+        "value": "2550.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "850.20",
+        "page": 1,
+        "value": "850.20"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "123.48",
+        "page": 1,
+        "value": "123.48"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13.72",
+        "page": 1,
+        "value": "13.72"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "59.08",
+        "page": 1,
+        "value": "59.08"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "29.54",
+        "page": 1,
+        "value": "29.54"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "446.40",
+        "page": 1,
+        "value": "446.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "223.20",
+        "page": 1,
+        "value": "223.20"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "sheet",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "4,192.97",
+    "page": 1,
+    "value": "4192.97"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Marshall-Petersen",
+    "page": 1,
+    "value": "Marshall-Petersen"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "419.30",
+    "page": 1,
+    "value": "419.30"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,612.27",
+    "page": 1,
+    "value": "4612.27"
+  }
+}

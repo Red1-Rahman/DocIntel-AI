@@ -1,0 +1,141 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Griffin, Davies and Mitchell",
+    "page": 1,
+    "value": "Griffin, Davies and Mitchell"
+  },
+  "doc_id": "syn-0266",
+  "expected_issue_codes": [],
+  "file": "syn-0266.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "10/15/2026",
+    "page": 1,
+    "value": "2026-10-15"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00246",
+    "page": 1,
+    "value": "SINV-2026-00246"
+  },
+  "layout": "classic",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "87.81",
+        "page": 1,
+        "value": "87.81"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "29.27",
+        "page": 1,
+        "value": "29.27"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "39.99",
+        "page": 1,
+        "value": "39.99"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "39.99",
+        "page": 1,
+        "value": "39.99"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "998.40",
+        "page": 1,
+        "value": "998.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "332.80",
+        "page": 1,
+        "value": "332.80"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1,
+    2
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "1,126.20",
+    "page": 1,
+    "value": "1126.20"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Green LLC",
+    "page": 1,
+    "value": "Green LLC"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "112.62",
+    "page": 1,
+    "value": "112.62"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "1,238.82",
+    "page": 1,
+    "value": "1238.82"
+  }
+}

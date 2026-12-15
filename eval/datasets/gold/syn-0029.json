@@ -1,0 +1,114 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Johnston, Sanchez and Kennedy",
+    "page": 1,
+    "value": "Johnston, Sanchez and Kennedy"
+  },
+  "doc_id": "syn-0029",
+  "expected_issue_codes": [],
+  "file": "syn-0029.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "07/28/2026",
+    "page": 1,
+    "value": "2026-07-28"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "BILL-2026-00027",
+    "page": 1,
+    "value": "BILL-2026-00027"
+  },
+  "layout": "letterhead",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "109.48",
+        "page": 1,
+        "value": "109.48"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "27.37",
+        "page": 1,
+        "value": "27.37"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "284.56",
+        "page": 1,
+        "value": "284.56"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "71.14",
+        "page": 1,
+        "value": "71.14"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "394.04",
+    "page": 1,
+    "value": "394.04"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Washington, Ryan and Cummings",
+    "page": 1,
+    "value": "Washington, Ryan and Cummings"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "29.55",
+    "page": 1,
+    "value": "29.55"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "423.59",
+    "page": 1,
+    "value": "423.59"
+  }
+}

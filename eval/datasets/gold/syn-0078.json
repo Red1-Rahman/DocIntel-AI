@@ -1,0 +1,140 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Green-Wright",
+    "page": 1,
+    "value": "Green-Wright"
+  },
+  "doc_id": "syn-0078",
+  "expected_issue_codes": [],
+  "file": "syn-0078.png",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "04/20/2026",
+    "page": 1,
+    "value": "2026-04-20"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00072",
+    "page": 1,
+    "value": "REF-2026-00072"
+  },
+  "layout": "classic",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,382.40",
+        "page": 1,
+        "value": "1382.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "345.60",
+        "page": 1,
+        "value": "345.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "572.00",
+        "page": 1,
+        "value": "572.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "572.00",
+        "page": 1,
+        "value": "572.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "190.00",
+        "page": 1,
+        "value": "190.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "95.00",
+        "page": 1,
+        "value": "95.00"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "image",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "2,144.40",
+    "page": 1,
+    "value": "2144.40"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Manning Group",
+    "page": 1,
+    "value": "Manning Group"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "214.44",
+    "page": 1,
+    "value": "214.44"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "2,358.84",
+    "page": 1,
+    "value": "2358.84"
+  }
+}

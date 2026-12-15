@@ -1,0 +1,116 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Shaw, Nelson and Martin",
+    "page": 1,
+    "value": "Shaw, Nelson and Martin"
+  },
+  "doc_id": "syn-0163",
+  "expected_issue_codes": [
+    "duplicate_invoice"
+  ],
+  "file": "syn-0163.csv",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "08/02/2026",
+    "page": 1,
+    "value": "2026-08-02"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00150",
+    "page": 1,
+    "value": "INV-2026-00150"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "72.50",
+        "page": 1,
+        "value": "72.50"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "72.50",
+        "page": 1,
+        "value": "72.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "109.48",
+        "page": 1,
+        "value": "109.48"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "15.64",
+        "page": 1,
+        "value": "15.64"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "sheet",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "181.98",
+    "page": 1,
+    "value": "181.98"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Buchanan LLC",
+    "page": 1,
+    "value": "Buchanan LLC"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "18.20",
+    "page": 1,
+    "value": "18.20"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "200.18",
+    "page": 1,
+    "value": "200.18"
+  }
+}

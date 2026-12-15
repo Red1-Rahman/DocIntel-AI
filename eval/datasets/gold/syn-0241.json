@@ -1,0 +1,140 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Lowery-Kennedy",
+    "page": 1,
+    "value": "Lowery-Kennedy"
+  },
+  "doc_id": "syn-0241",
+  "expected_issue_codes": [],
+  "file": "syn-0241.png",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "03/07/2026",
+    "page": 1,
+    "value": "2026-03-07"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00223",
+    "page": 1,
+    "value": "REF-2026-00223"
+  },
+  "layout": "compact",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,695.00",
+        "page": 1,
+        "value": "2695.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "539.00",
+        "page": 1,
+        "value": "539.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "48.69",
+        "page": 1,
+        "value": "48.69"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "16.23",
+        "page": 1,
+        "value": "16.23"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "30.68",
+        "page": 1,
+        "value": "30.68"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "15.34",
+        "page": 1,
+        "value": "15.34"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "image",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "2,774.37",
+    "page": 1,
+    "value": "2774.37"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Moody-Taylor",
+    "page": 1,
+    "value": "Moody-Taylor"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "208.08",
+    "page": 1,
+    "value": "208.08"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "2,982.45",
+    "page": 1,
+    "value": "2982.45"
+  }
+}

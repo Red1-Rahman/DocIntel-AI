@@ -1,0 +1,142 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Williams-Williams",
+    "page": 1,
+    "value": "Williams-Williams"
+  },
+  "doc_id": "syn-0292",
+  "expected_issue_codes": [
+    "total_mismatch"
+  ],
+  "file": "syn-0291.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "12/27/2026",
+    "page": 1,
+    "value": "2026-12-27"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "BILL-2026-00270",
+    "page": 1,
+    "value": "BILL-2026-00270"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "633.60",
+        "page": 1,
+        "value": "633.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "316.80",
+        "page": 1,
+        "value": "316.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,376.00",
+        "page": 1,
+        "value": "2376.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "594.00",
+        "page": 1,
+        "value": "594.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "5,395.50",
+        "page": 1,
+        "value": "5395.50"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "599.50",
+        "page": 1,
+        "value": "599.50"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    2
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "8,405.10",
+    "page": 1,
+    "value": "8405.10"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Luna-Gallagher",
+    "page": 1,
+    "value": "Luna-Gallagher"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "630.38",
+    "page": 1,
+    "value": "630.38"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "9,036.48",
+    "page": 1,
+    "value": "9036.48"
+  }
+}

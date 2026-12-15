@@ -1,0 +1,246 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Tran, Jordan and Williams",
+    "page": 1,
+    "value": "Tran, Jordan and Williams"
+  },
+  "doc_id": "syn-0052",
+  "expected_issue_codes": [
+    "missing_invoice_number"
+  ],
+  "file": "syn-0052.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "26.02.2026",
+    "page": 1,
+    "value": "2026-02-26"
+  },
+  "invoice_number": {
+    "confidence": 0.0,
+    "evidence": null,
+    "page": 1,
+    "value": null
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "592,80",
+        "page": 1,
+        "value": "592.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "98,80",
+        "page": 1,
+        "value": "98.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "97,09",
+        "page": 1,
+        "value": "97.09"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13,87",
+        "page": 1,
+        "value": "13.87"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "182,14",
+        "page": 1,
+        "value": "182.14"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "26,02",
+        "page": 1,
+        "value": "26.02"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4.796,00",
+        "page": 1,
+        "value": "4796.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "599,50",
+        "page": 1,
+        "value": "599.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "73,98",
+        "page": 1,
+        "value": "73.98"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "24,66",
+        "page": 1,
+        "value": "24.66"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4.752,00",
+        "page": 1,
+        "value": "4752.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "528,00",
+        "page": 1,
+        "value": "528.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "377,91",
+        "page": 1,
+        "value": "377.91"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "41,99",
+        "page": 1,
+        "value": "41.99"
+      }
+    }
+  ],
+  "number_style": "eu",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "10.871,92",
+    "page": 1,
+    "value": "10871.92"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Mckee, Gardner and Davenport",
+    "page": 1,
+    "value": "Mckee, Gardner and Davenport"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "1.087,19",
+    "page": 1,
+    "value": "1087.19"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "11.959,11",
+    "page": 1,
+    "value": "11959.11"
+  }
+}

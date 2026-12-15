@@ -1,0 +1,168 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Carroll, Sullivan and Bass",
+    "page": 1,
+    "value": "Carroll, Sullivan and Bass"
+  },
+  "doc_id": "syn-0068",
+  "expected_issue_codes": [
+    "total_mismatch"
+  ],
+  "file": "syn-0067.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "10/12/2026",
+    "page": 1,
+    "value": "2026-10-12"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00063",
+    "page": 1,
+    "value": "REF-2026-00063"
+  },
+  "layout": "letterhead",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "524.40",
+        "page": 1,
+        "value": "524.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "87.40",
+        "page": 1,
+        "value": "87.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,036.00",
+        "page": 1,
+        "value": "3036.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "506.00",
+        "page": 1,
+        "value": "506.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "66.40",
+        "page": 1,
+        "value": "66.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13.28",
+        "page": 1,
+        "value": "13.28"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "30.10",
+        "page": 1,
+        "value": "30.10"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "15.05",
+        "page": 1,
+        "value": "15.05"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    2
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "3,656.90",
+    "page": 1,
+    "value": "3656.90"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Bentley, Byrd and Orr",
+    "page": 1,
+    "value": "Bentley, Byrd and Orr"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "731.38",
+    "page": 1,
+    "value": "731.38"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,389.28",
+    "page": 1,
+    "value": "4389.28"
+  }
+}

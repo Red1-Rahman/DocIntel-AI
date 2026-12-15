@@ -1,0 +1,114 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Ballard Ltd",
+    "page": 1,
+    "value": "Ballard Ltd"
+  },
+  "doc_id": "syn-0282",
+  "expected_issue_codes": [],
+  "file": "syn-0282.png",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "02/28/2026",
+    "page": 1,
+    "value": "2026-02-28"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00260",
+    "page": 1,
+    "value": "INV-2026-00260"
+  },
+  "layout": "modern",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,057.60",
+        "page": 1,
+        "value": "3057.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "764.40",
+        "page": 1,
+        "value": "764.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,027.20",
+        "page": 1,
+        "value": "1027.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "513.60",
+        "page": 1,
+        "value": "513.60"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "image",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "4,084.80",
+    "page": 1,
+    "value": "4084.80"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "May-Turner",
+    "page": 1,
+    "value": "May-Turner"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "306.36",
+    "page": 1,
+    "value": "306.36"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,391.16",
+    "page": 1,
+    "value": "4391.16"
+  }
+}

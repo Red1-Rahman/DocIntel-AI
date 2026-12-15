@@ -1,0 +1,114 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Combs Ltd",
+    "page": 1,
+    "value": "Combs Ltd"
+  },
+  "doc_id": "syn-0240",
+  "expected_issue_codes": [],
+  "file": "syn-0240.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "01/23/2026",
+    "page": 1,
+    "value": "2026-01-23"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00222",
+    "page": 1,
+    "value": "SINV-2026-00222"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "589.85",
+        "page": 1,
+        "value": "589.85"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "117.97",
+        "page": 1,
+        "value": "117.97"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,061.73",
+        "page": 1,
+        "value": "1061.73"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "117.97",
+        "page": 1,
+        "value": "117.97"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "scanned",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "1,651.58",
+    "page": 1,
+    "value": "1651.58"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Walker-Flores",
+    "page": 1,
+    "value": "Walker-Flores"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "82.58",
+    "page": 1,
+    "value": "82.58"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "1,734.16",
+    "page": 1,
+    "value": "1734.16"
+  }
+}

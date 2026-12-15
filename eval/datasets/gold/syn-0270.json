@@ -1,0 +1,90 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Conner and Sons",
+    "page": 1,
+    "value": "Conner and Sons"
+  },
+  "doc_id": "syn-0270",
+  "expected_issue_codes": [
+    "duplicate_invoice"
+  ],
+  "file": "syn-0270.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "02/17/2026",
+    "page": 1,
+    "value": "2026-02-17"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00250",
+    "page": 1,
+    "value": "INV-2026-00250"
+  },
+  "layout": "modern",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "39.84",
+        "page": 1,
+        "value": "39.84"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "13.28",
+        "page": 1,
+        "value": "13.28"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "39.84",
+    "page": 1,
+    "value": "39.84"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Hicks-Martinez",
+    "page": 1,
+    "value": "Hicks-Martinez"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "0.00",
+    "page": 1,
+    "value": "0.00"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "39.84",
+    "page": 1,
+    "value": "39.84"
+  }
+}
