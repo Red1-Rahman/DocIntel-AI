@@ -18,13 +18,13 @@ from docintel.dataset.splits import assign_split
 def _kinds(kind: str, count: int = 60) -> list[GeneratedInvoice]:
     generator = SyntheticGenerator(3)
     invoices = generator.generate(count)
-    groups = group_documents(invoices, generator.rng)
+    groups = group_documents(invoices, seed=3)
     return [invoice for group in groups if group.kind == kind for invoice in group.invoices]
 
 
 def _group_for(invoice: GeneratedInvoice, count: int = 60) -> DocumentGroup:
     generator = SyntheticGenerator(3)
-    groups = group_documents(generator.generate(count), generator.rng)
+    groups = group_documents(generator.generate(count), seed=3)
     for group in groups:
         if any(candidate.gold.doc_id == invoice.gold.doc_id for candidate in group.invoices):
             return group
@@ -64,7 +64,7 @@ def test_pdf_contains_gold_evidence() -> None:
 
 def test_bundle_start_pages_are_ordered() -> None:
     generator = SyntheticGenerator(3)
-    groups = group_documents(generator.generate(60), generator.rng)
+    groups = group_documents(generator.generate(60), seed=3)
     bundle = next(group for group in groups if len(group.invoices) > 1)
     result = render_pdf(bundle.invoices)
     starts = [result.starts[invoice.gold.doc_id] for invoice in bundle.invoices]

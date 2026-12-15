@@ -31,7 +31,7 @@ def build_dataset(
     """Generate ``count`` invoices; same seed => same gold, splits and PDFs."""
 
     generator = SyntheticGenerator(seed)
-    groups = group_documents(generator.generate(count), generator.rng)
+    groups = group_documents(generator.generate(count), seed=seed)
     generated_dir = out_root / "generated"
     gold_dir = out_root / "gold"
     _reset(generated_dir, "syn-*")

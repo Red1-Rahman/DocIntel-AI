@@ -6,6 +6,7 @@ byte-identical PDFs.
 
 from io import BytesIO
 from typing import NamedTuple
+from xml.sax.saxutils import escape
 
 from reportlab import rl_config
 from reportlab.lib.colors import Color, HexColor
@@ -161,7 +162,7 @@ def _header(
     table = Table(
         [
             [
-                Paragraph(invoice.rendered.supplier_name, styles["supplier"]),
+                _p(invoice.rendered.supplier_name, styles["supplier"]),
                 Paragraph(layout.title, styles["title"]),
             ]
         ],
@@ -187,20 +188,26 @@ def _meta_table(
             cells.append(
                 [
                     _label(left[0], styles),
-                    Paragraph(left[1], styles["body"]),
+                    _p(left[1], styles["body"]),
                     _label(right[0], styles),
-                    Paragraph(right[1], styles["body"]),
+                    _p(right[1], styles["body"]),
                 ]
             )
         widths = [width * 0.18, width * 0.32, width * 0.18, width * 0.32]
     else:
-        cells = [[_label(name, styles), Paragraph(value, styles["body"])] for name, value in rows]
+        cells = [[_label(name, styles), _p(value, styles["body"])] for name, value in rows]
         widths = [width * 0.25, width * 0.75]
     table = Table(cells, colWidths=widths)
     table.setStyle(
         TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)])
     )
     return table
+
+
+def _p(text: str, style: ParagraphStyle) -> Paragraph:
+    """Escape user text so reportlab's mini-HTML cannot swallow ``&`` or ``<``."""
+
+    return Paragraph(escape(text), style)
 
 
 def _label(text: str, styles: dict[str, ParagraphStyle]) -> Paragraph:
@@ -221,10 +228,10 @@ def _items_table(
     for line in invoice.rendered.lines:
         rows.append(
             [
-                Paragraph(line.description, styles["cell"]),
-                Paragraph(line.quantity, styles["right"]),
-                Paragraph(line.unit_price, styles["right"]),
-                Paragraph(line.line_total, styles["right"]),
+                _p(line.description, styles["cell"]),
+                _p(line.quantity, styles["right"]),
+                _p(line.unit_price, styles["right"]),
+                _p(line.line_total, styles["right"]),
             ]
         )
     table = Table(rows, colWidths=[width * 0.52, width * 0.10, width * 0.19, width * 0.19])
@@ -255,12 +262,12 @@ def _totals_table(
 ) -> Table:
     rendered = invoice.rendered
     rows = [
-        [Paragraph("Subtotal", styles["body"]), Paragraph(rendered.subtotal, styles["right"])],
+        [Paragraph("Subtotal", styles["body"]), _p(rendered.subtotal, styles["right"])],
         [
             Paragraph(f"Tax {rendered.tax_rate_percent}", styles["body"]),
-            Paragraph(rendered.tax, styles["right"]),
+            _p(rendered.tax, styles["right"]),
         ],
-        [Paragraph("Total", styles["meta"]), Paragraph(rendered.total, styles["meta"])],
+        [Paragraph("Total", styles["meta"]), _p(rendered.total, styles["meta"])],
     ]
     table = Table(rows, colWidths=[width * 0.2, width * 0.2], hAlign="RIGHT")
     table.setStyle(

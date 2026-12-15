@@ -13,11 +13,14 @@ def stable_byte(key: str) -> int:
     return int(hashlib.sha256(key.encode("utf-8")).hexdigest()[:8], 16) % 256
 
 
-def group_documents(
-    invoices: Sequence[GeneratedInvoice], rng: random.Random
-) -> list[DocumentGroup]:
-    """Keep sheets and images single; bundle some consecutive digital invoices."""
+def group_documents(invoices: Sequence[GeneratedInvoice], *, seed: int) -> list[DocumentGroup]:
+    """Keep sheets and images single; bundle some consecutive digital invoices.
 
+    The bundling stream is seeded separately from invoice generation, so the same
+    seed and a larger ``--n`` keep every earlier file and page assignment.
+    """
+
+    rng = random.Random(seed)
     groups: list[DocumentGroup] = []
     index = 0
     while index < len(invoices):

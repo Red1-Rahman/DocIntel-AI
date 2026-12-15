@@ -55,6 +55,13 @@ def test_splits_are_disjoint_and_frozen(tmp_path: Path) -> None:
     build_dataset(seed=6, count=12, out_root=tmp_path, force=True)
 
 
+def test_larger_run_keeps_earlier_gold(tmp_path: Path) -> None:
+    build_dataset(seed=5, count=8, out_root=tmp_path / "small")
+    build_dataset(seed=5, count=20, out_root=tmp_path / "big")
+    for path in (tmp_path / "small" / "gold").glob("*.json"):
+        assert (tmp_path / "big" / "gold" / path.name).read_bytes() == path.read_bytes()
+
+
 def test_gold_survives_round_trip(tmp_path: Path) -> None:
     build_dataset(seed=5, count=12, out_root=tmp_path)
     for path in (tmp_path / "gold").glob("*.json"):
