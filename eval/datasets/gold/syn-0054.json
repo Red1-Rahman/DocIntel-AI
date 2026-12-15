@@ -1,0 +1,168 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Dickson-Brady",
+    "page": 1,
+    "value": "Dickson-Brady"
+  },
+  "doc_id": "syn-0054",
+  "expected_issue_codes": [
+    "duplicate_invoice"
+  ],
+  "file": "syn-0054.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "06/19/2026",
+    "page": 1,
+    "value": "2026-06-19"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00050",
+    "page": 1,
+    "value": "REF-2026-00050"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "86.76",
+        "page": 1,
+        "value": "86.76"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "86.76",
+        "page": 1,
+        "value": "86.76"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,657.50",
+        "page": 1,
+        "value": "3657.50"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "522.50",
+        "page": 1,
+        "value": "522.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "775.36",
+        "page": 1,
+        "value": "775.36"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "96.92",
+        "page": 1,
+        "value": "96.92"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "443.05",
+        "page": 1,
+        "value": "443.05"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "88.61",
+        "page": 1,
+        "value": "88.61"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "scanned",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "4,962.67",
+    "page": 1,
+    "value": "4962.67"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Wright, Garcia and Deleon",
+    "page": 1,
+    "value": "Wright, Garcia and Deleon"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "372.20",
+    "page": 1,
+    "value": "372.20"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "5,334.87",
+    "page": 1,
+    "value": "5334.87"
+  }
+}

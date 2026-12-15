@@ -1,0 +1,402 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Lyons-Bender",
+    "page": 1,
+    "value": "Lyons-Bender"
+  },
+  "doc_id": "syn-0124",
+  "expected_issue_codes": [
+    "total_mismatch"
+  ],
+  "file": "syn-0124.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "04/04/2026",
+    "page": 1,
+    "value": "2026-04-04"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "BILL-2026-00114",
+    "page": 1,
+    "value": "BILL-2026-00114"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "406.62",
+        "page": 1,
+        "value": "406.62"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "135.54",
+        "page": 1,
+        "value": "135.54"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "704.90",
+        "page": 1,
+        "value": "704.90"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "100.70",
+        "page": 1,
+        "value": "100.70"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "73.19",
+        "page": 1,
+        "value": "73.19"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "73.19",
+        "page": 1,
+        "value": "73.19"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,888.50",
+        "page": 1,
+        "value": "3888.50"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "555.50",
+        "page": 1,
+        "value": "555.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "701.52",
+        "page": 1,
+        "value": "701.52"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "87.69",
+        "page": 1,
+        "value": "87.69"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,070.40",
+        "page": 1,
+        "value": "4070.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "508.80",
+        "page": 1,
+        "value": "508.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "35.99",
+        "page": 1,
+        "value": "35.99"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "35.99",
+        "page": 1,
+        "value": "35.99"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "620.27",
+        "page": 1,
+        "value": "620.27"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "88.61",
+        "page": 1,
+        "value": "88.61"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,352.40",
+        "page": 1,
+        "value": "4352.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "725.40",
+        "page": 1,
+        "value": "725.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "217.95",
+        "page": 1,
+        "value": "217.95"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "43.59",
+        "page": 1,
+        "value": "43.59"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,712.00",
+        "page": 1,
+        "value": "1712.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "342.40",
+        "page": 1,
+        "value": "342.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "983.92",
+        "page": 1,
+        "value": "983.92"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "122.99",
+        "page": 1,
+        "value": "122.99"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,680.00",
+        "page": 1,
+        "value": "4680.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "780.00",
+        "page": 1,
+        "value": "780.00"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "22,447.66",
+    "page": 1,
+    "value": "22447.66"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Gonzales-Harrison",
+    "page": 1,
+    "value": "Gonzales-Harrison"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "1,122.38",
+    "page": 1,
+    "value": "1122.38"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "23,571.04",
+    "page": 1,
+    "value": "23571.04"
+  }
+}

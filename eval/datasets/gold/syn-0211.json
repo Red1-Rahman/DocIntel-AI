@@ -1,0 +1,89 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Hicks, Bullock and Bailey",
+    "page": 1,
+    "value": "Hicks, Bullock and Bailey"
+  },
+  "doc_id": "syn-0211",
+  "expected_issue_codes": [],
+  "file": "syn-0211.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "10/14/2026",
+    "page": 1,
+    "value": "2026-10-14"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00195",
+    "page": 1,
+    "value": "REF-2026-00195"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "16.23",
+        "page": 1,
+        "value": "16.23"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "1",
+        "page": 1,
+        "value": "1"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "16.23",
+        "page": 1,
+        "value": "16.23"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1,
+    2
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "16.23",
+    "page": 1,
+    "value": "16.23"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Dixon Inc",
+    "page": 1,
+    "value": "Dixon Inc"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "1.22",
+    "page": 1,
+    "value": "1.22"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "17.45",
+    "page": 1,
+    "value": "17.45"
+  }
+}

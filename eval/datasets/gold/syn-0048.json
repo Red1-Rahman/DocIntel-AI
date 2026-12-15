@@ -1,0 +1,166 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Harris-Walters",
+    "page": 1,
+    "value": "Harris-Walters"
+  },
+  "doc_id": "syn-0048",
+  "expected_issue_codes": [],
+  "file": "syn-0048.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "05/07/2026",
+    "page": 1,
+    "value": "2026-05-07"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00045",
+    "page": 1,
+    "value": "SINV-2026-00045"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "658.35",
+        "page": 1,
+        "value": "658.35"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "94.05",
+        "page": 1,
+        "value": "94.05"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,213.60",
+        "page": 1,
+        "value": "3213.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "803.40",
+        "page": 1,
+        "value": "803.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,920.00",
+        "page": 1,
+        "value": "1920.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "320.00",
+        "page": 1,
+        "value": "320.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "953.84",
+        "page": 1,
+        "value": "953.84"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "119.23",
+        "page": 1,
+        "value": "119.23"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "6,745.79",
+    "page": 1,
+    "value": "6745.79"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Campbell-Clark",
+    "page": 1,
+    "value": "Campbell-Clark"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "1,349.16",
+    "page": 1,
+    "value": "1349.16"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "8,094.95",
+    "page": 1,
+    "value": "8094.95"
+  }
+}

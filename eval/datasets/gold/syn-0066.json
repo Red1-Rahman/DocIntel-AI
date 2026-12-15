@@ -1,0 +1,140 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Cortez LLC",
+    "page": 1,
+    "value": "Cortez LLC"
+  },
+  "doc_id": "syn-0066",
+  "expected_issue_codes": [],
+  "file": "syn-0064.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "04/06/2026",
+    "page": 1,
+    "value": "2026-04-06"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00061",
+    "page": 1,
+    "value": "REF-2026-00061"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,088.80",
+        "page": 1,
+        "value": "3088.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "772.20",
+        "page": 1,
+        "value": "772.20"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "49.86",
+        "page": 1,
+        "value": "49.86"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "24.93",
+        "page": 1,
+        "value": "24.93"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,579.20",
+        "page": 1,
+        "value": "1579.20"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "225.60",
+        "page": 1,
+        "value": "225.60"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    4
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "4,717.86",
+    "page": 1,
+    "value": "4717.86"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Mccall, Hanson and Alvarado",
+    "page": 1,
+    "value": "Mccall, Hanson and Alvarado"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "235.89",
+    "page": 1,
+    "value": "235.89"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,953.75",
+    "page": 1,
+    "value": "4953.75"
+  }
+}

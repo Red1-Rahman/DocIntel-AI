@@ -1,0 +1,90 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "EUR",
+    "page": 1,
+    "value": "EUR"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Jackson, Miller and Robertson",
+    "page": 1,
+    "value": "Jackson, Miller and Robertson"
+  },
+  "doc_id": "syn-0070",
+  "expected_issue_codes": [
+    "missing_invoice_number"
+  ],
+  "file": "syn-0070.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "05.06.2026",
+    "page": 1,
+    "value": "2026-06-05"
+  },
+  "invoice_number": {
+    "confidence": 0.0,
+    "evidence": null,
+    "page": 1,
+    "value": null
+  },
+  "layout": "modern",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "103,25",
+        "page": 1,
+        "value": "103.25"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "14,75",
+        "page": 1,
+        "value": "14.75"
+      }
+    }
+  ],
+  "number_style": "eu",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "103,25",
+    "page": 1,
+    "value": "103.25"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Lewis, Kennedy and Santana",
+    "page": 1,
+    "value": "Lewis, Kennedy and Santana"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "7,74",
+    "page": 1,
+    "value": "7.74"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "110,99",
+    "page": 1,
+    "value": "110.99"
+  }
+}

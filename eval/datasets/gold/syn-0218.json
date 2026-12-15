@@ -1,0 +1,244 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Jones-Lin",
+    "page": 1,
+    "value": "Jones-Lin"
+  },
+  "doc_id": "syn-0218",
+  "expected_issue_codes": [],
+  "file": "syn-0218.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "07/25/2026",
+    "page": 1,
+    "value": "2026-07-25"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00201",
+    "page": 1,
+    "value": "INV-2026-00201"
+  },
+  "layout": "letterhead",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "963.84",
+        "page": 1,
+        "value": "963.84"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "8",
+        "page": 1,
+        "value": "8"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "120.48",
+        "page": 1,
+        "value": "120.48"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "512.04",
+        "page": 1,
+        "value": "512.04"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "128.01",
+        "page": 1,
+        "value": "128.01"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,730.40",
+        "page": 1,
+        "value": "1730.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "247.20",
+        "page": 1,
+        "value": "247.20"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,446.00",
+        "page": 1,
+        "value": "4446.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "741.00",
+        "page": 1,
+        "value": "741.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Licence - annual",
+        "page": 1,
+        "value": "Licence - annual"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "513.60",
+        "page": 1,
+        "value": "513.60"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "256.80",
+        "page": 1,
+        "value": "256.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,472.00",
+        "page": 1,
+        "value": "1472.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "294.40",
+        "page": 1,
+        "value": "294.40"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "435.00",
+        "page": 1,
+        "value": "435.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "72.50",
+        "page": 1,
+        "value": "72.50"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "scanned",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "10,072.88",
+    "page": 1,
+    "value": "10072.88"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Johnson-Wood",
+    "page": 1,
+    "value": "Johnson-Wood"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "503.64",
+    "page": 1,
+    "value": "503.64"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "10,576.52",
+    "page": 1,
+    "value": "10576.52"
+  }
+}

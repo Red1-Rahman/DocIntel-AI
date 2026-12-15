@@ -1,0 +1,88 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Guerrero Inc",
+    "page": 1,
+    "value": "Guerrero Inc"
+  },
+  "doc_id": "syn-0179",
+  "expected_issue_codes": [],
+  "file": "syn-0179.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "10/08/2026",
+    "page": 1,
+    "value": "2026-10-08"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00165",
+    "page": 1,
+    "value": "SINV-2026-00165"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "293.52",
+        "page": 1,
+        "value": "293.52"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "97.84",
+        "page": 1,
+        "value": "97.84"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "poor",
+  "source": "scanned",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "293.52",
+    "page": 1,
+    "value": "293.52"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Fernandez and Sons",
+    "page": 1,
+    "value": "Fernandez and Sons"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "58.70",
+    "page": 1,
+    "value": "58.70"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "352.22",
+    "page": 1,
+    "value": "352.22"
+  }
+}

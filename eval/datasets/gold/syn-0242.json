@@ -1,0 +1,140 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Gilbert-Bullock",
+    "page": 1,
+    "value": "Gilbert-Bullock"
+  },
+  "doc_id": "syn-0242",
+  "expected_issue_codes": [],
+  "file": "syn-0242.png",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "03/15/2026",
+    "page": 1,
+    "value": "2026-03-15"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00224",
+    "page": 1,
+    "value": "SINV-2026-00224"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Travel reimbursement",
+        "page": 1,
+        "value": "Travel reimbursement"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "361.80",
+        "page": 1,
+        "value": "361.80"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "90.45",
+        "page": 1,
+        "value": "90.45"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Spare battery",
+        "page": 1,
+        "value": "Spare battery"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "246.33",
+        "page": 1,
+        "value": "246.33"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "27.37",
+        "page": 1,
+        "value": "27.37"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Audit report",
+        "page": 1,
+        "value": "Audit report"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "5,187.00",
+        "page": 1,
+        "value": "5187.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "741.00",
+        "page": 1,
+        "value": "741.00"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "image",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "5,795.13",
+    "page": 1,
+    "value": "5795.13"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Blake Group",
+    "page": 1,
+    "value": "Blake Group"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "289.76",
+    "page": 1,
+    "value": "289.76"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "6,084.89",
+    "page": 1,
+    "value": "6084.89"
+  }
+}

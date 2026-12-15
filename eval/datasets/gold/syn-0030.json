@@ -1,0 +1,114 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Gomez-Jenkins",
+    "page": 1,
+    "value": "Gomez-Jenkins"
+  },
+  "doc_id": "syn-0030",
+  "expected_issue_codes": [],
+  "file": "syn-0030.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "07/08/2026",
+    "page": 1,
+    "value": "2026-07-08"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "BILL-2026-00028",
+    "page": 1,
+    "value": "BILL-2026-00028"
+  },
+  "layout": "tabular",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cable set",
+        "page": 1,
+        "value": "Cable set"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "57.84",
+        "page": 1,
+        "value": "57.84"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "14.46",
+        "page": 1,
+        "value": "14.46"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "998.40",
+        "page": 1,
+        "value": "998.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "499.20",
+        "page": 1,
+        "value": "499.20"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "1,056.24",
+    "page": 1,
+    "value": "1056.24"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Lee-Davis",
+    "page": 1,
+    "value": "Lee-Davis"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "52.81",
+    "page": 1,
+    "value": "52.81"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "1,109.05",
+    "page": 1,
+    "value": "1109.05"
+  }
+}

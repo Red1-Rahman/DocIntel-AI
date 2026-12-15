@@ -1,0 +1,116 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Morales-Jones",
+    "page": 1,
+    "value": "Morales-Jones"
+  },
+  "doc_id": "syn-0012",
+  "expected_issue_codes": [
+    "total_mismatch"
+  ],
+  "file": "syn-0012.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "04/02/2026",
+    "page": 1,
+    "value": "2026-04-02"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "BILL-2026-00011",
+    "page": 1,
+    "value": "BILL-2026-00011"
+  },
+  "layout": "compact",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "3,662.40",
+        "page": 1,
+        "value": "3662.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "523.20",
+        "page": 1,
+        "value": "523.20"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Hardware adapter",
+        "page": 1,
+        "value": "Hardware adapter"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "279.93",
+        "page": 1,
+        "value": "279.93"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "7",
+        "page": 1,
+        "value": "7"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "39.99",
+        "page": 1,
+        "value": "39.99"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "3,942.33",
+    "page": 1,
+    "value": "3942.33"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Perez Inc",
+    "page": 1,
+    "value": "Perez Inc"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "788.47",
+    "page": 1,
+    "value": "788.47"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,731.80",
+    "page": 1,
+    "value": "4731.80"
+  }
+}

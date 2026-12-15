@@ -1,0 +1,140 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "GBP",
+    "page": 1,
+    "value": "GBP"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Bean LLC",
+    "page": 1,
+    "value": "Bean LLC"
+  },
+  "doc_id": "syn-0228",
+  "expected_issue_codes": [],
+  "file": "syn-0228.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "08/15/2026",
+    "page": 1,
+    "value": "2026-08-15"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "INV-2026-00210",
+    "page": 1,
+    "value": "INV-2026-00210"
+  },
+  "layout": "modern",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "251.72",
+        "page": 1,
+        "value": "251.72"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "62.93",
+        "page": 1,
+        "value": "62.93"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "313.50",
+        "page": 1,
+        "value": "313.50"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "104.50",
+        "page": 1,
+        "value": "104.50"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Cloud hosting",
+        "page": 1,
+        "value": "Cloud hosting"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "235.94",
+        "page": 1,
+        "value": "235.94"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "2",
+        "page": 1,
+        "value": "2"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "117.97",
+        "page": 1,
+        "value": "117.97"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "801.16",
+    "page": 1,
+    "value": "801.16"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Henderson, Cox and Cox",
+    "page": 1,
+    "value": "Henderson, Cox and Cox"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "40.06",
+    "page": 1,
+    "value": "40.06"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "841.22",
+    "page": 1,
+    "value": "841.22"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Johnson, Miller and King",
+    "page": 1,
+    "value": "Johnson, Miller and King"
+  },
+  "doc_id": "syn-0130",
+  "expected_issue_codes": [],
+  "file": "syn-0130.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "02/16/2026",
+    "page": 1,
+    "value": "2026-02-16"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00120",
+    "page": 1,
+    "value": "SINV-2026-00120"
+  },
+  "layout": "modern",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "393.96",
+        "page": 1,
+        "value": "393.96"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "6",
+        "page": 1,
+        "value": "6"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "65.66",
+        "page": 1,
+        "value": "65.66"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "393.96",
+    "page": 1,
+    "value": "393.96"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Roberts-Landry",
+    "page": 1,
+    "value": "Roberts-Landry"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "39.40",
+    "page": 1,
+    "value": "39.40"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "433.36",
+    "page": 1,
+    "value": "433.36"
+  }
+}

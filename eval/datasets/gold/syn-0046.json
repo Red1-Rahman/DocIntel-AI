@@ -1,0 +1,193 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "USD",
+    "page": 1,
+    "value": "USD"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Smith, Montoya and Evans",
+    "page": 1,
+    "value": "Smith, Montoya and Evans"
+  },
+  "doc_id": "syn-0046",
+  "expected_issue_codes": [],
+  "file": "syn-0046.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "08/27/2026",
+    "page": 1,
+    "value": "2026-08-27"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "BILL-2026-00043",
+    "page": 1,
+    "value": "BILL-2026-00043"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Training session",
+        "page": 1,
+        "value": "Training session"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,815.00",
+        "page": 1,
+        "value": "1815.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "605.00",
+        "page": 1,
+        "value": "605.00"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "2,966.40",
+        "page": 1,
+        "value": "2966.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "329.60",
+        "page": 1,
+        "value": "329.60"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Consulting hours",
+        "page": 1,
+        "value": "Consulting hours"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "795.15",
+        "page": 1,
+        "value": "795.15"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "88.35",
+        "page": 1,
+        "value": "88.35"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "950.40",
+        "page": 1,
+        "value": "950.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "3",
+        "page": 1,
+        "value": "3"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "316.80",
+        "page": 1,
+        "value": "316.80"
+      }
+    },
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "On-site support",
+        "page": 1,
+        "value": "On-site support"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "1,280.00",
+        "page": 1,
+        "value": "1280.00"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "4",
+        "page": 1,
+        "value": "4"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "320.00",
+        "page": 1,
+        "value": "320.00"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1,
+    2
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "7,806.95",
+    "page": 1,
+    "value": "7806.95"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Turner, Riggs and Roman",
+    "page": 1,
+    "value": "Turner, Riggs and Roman"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "585.52",
+    "page": 1,
+    "value": "585.52"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "8,392.47",
+    "page": 1,
+    "value": "8392.47"
+  }
+}

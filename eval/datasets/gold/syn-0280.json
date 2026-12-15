@@ -1,0 +1,88 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Miller Ltd",
+    "page": 1,
+    "value": "Miller Ltd"
+  },
+  "doc_id": "syn-0280",
+  "expected_issue_codes": [],
+  "file": "syn-0280.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "02/26/2026",
+    "page": 1,
+    "value": "2026-02-26"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "SINV-2026-00258",
+    "page": 1,
+    "value": "SINV-2026-00258"
+  },
+  "layout": "classic",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Printer toner",
+        "page": 1,
+        "value": "Printer toner"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "324.90",
+        "page": 1,
+        "value": "324.90"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "5",
+        "page": 1,
+        "value": "5"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "64.98",
+        "page": 1,
+        "value": "64.98"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "degraded",
+  "source": "scanned",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "324.90",
+    "page": 1,
+    "value": "324.90"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Morgan, Bradshaw and Williams",
+    "page": 1,
+    "value": "Morgan, Bradshaw and Williams"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "0.00",
+    "page": 1,
+    "value": "0.00"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "324.90",
+    "page": 1,
+    "value": "324.90"
+  }
+}

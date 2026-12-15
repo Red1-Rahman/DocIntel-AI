@@ -1,0 +1,88 @@
+{
+  "currency": {
+    "confidence": 1.0,
+    "evidence": "BDT",
+    "page": 1,
+    "value": "BDT"
+  },
+  "customer_name": {
+    "confidence": 1.0,
+    "evidence": "Davis Group",
+    "page": 1,
+    "value": "Davis Group"
+  },
+  "doc_id": "syn-0049",
+  "expected_issue_codes": [],
+  "file": "syn-0049.pdf",
+  "invoice_date": {
+    "confidence": 1.0,
+    "evidence": "06/07/2026",
+    "page": 1,
+    "value": "2026-06-07"
+  },
+  "invoice_number": {
+    "confidence": 1.0,
+    "evidence": "REF-2026-00046",
+    "page": 1,
+    "value": "REF-2026-00046"
+  },
+  "layout": "boxed",
+  "line_items": [
+    {
+      "description": {
+        "confidence": 1.0,
+        "evidence": "Design retainer",
+        "page": 1,
+        "value": "Design retainer"
+      },
+      "line_total": {
+        "confidence": 1.0,
+        "evidence": "4,406.40",
+        "page": 1,
+        "value": "4406.40"
+      },
+      "quantity": {
+        "confidence": 1.0,
+        "evidence": "9",
+        "page": 1,
+        "value": "9"
+      },
+      "unit_price": {
+        "confidence": 1.0,
+        "evidence": "489.60",
+        "page": 1,
+        "value": "489.60"
+      }
+    }
+  ],
+  "number_style": "us",
+  "pages": [
+    1
+  ],
+  "quality_tier": "clean",
+  "source": "digital",
+  "subtotal": {
+    "confidence": 1.0,
+    "evidence": "4,406.40",
+    "page": 1,
+    "value": "4406.40"
+  },
+  "supplier_name": {
+    "confidence": 1.0,
+    "evidence": "Wagner-King",
+    "page": 1,
+    "value": "Wagner-King"
+  },
+  "tax": {
+    "confidence": 1.0,
+    "evidence": "440.64",
+    "page": 1,
+    "value": "440.64"
+  },
+  "total": {
+    "confidence": 1.0,
+    "evidence": "4,847.04",
+    "page": 1,
+    "value": "4847.04"
+  }
+}
